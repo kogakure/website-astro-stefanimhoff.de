@@ -1,11 +1,11 @@
 ---
 title: Hotaru goes open source
-subtitle: A firefly lantern against a flood of generated news
+subtitle: A firefly lantern against a flood of news
 slug: hotaru-goes-open-source
 date: 2026-12-04
 draft: true
 author: Stefan Imhoff
-description: Twenty years of RSS, four rented readers, and a flood of AI-generated posts later, I built my own. Hotaru is a self-hosted feed reader that scores every item for Signal, Facts and Hype, learns what I care about, and runs as one Docker container. Today it’s open source.
+description: Twenty years of RSS, four rented readers, and a flood of news later, I built my own. Hotaru is a self-hosted feed reader that scores every item for Signal, Facts and Hype, learns what I care about, and runs as one Docker container. Today it’s open source.
 # TODO: add `cover: /assets/images/cover/hotaru-goes-open-source.webp` once the cover is exported (1500×938).
 tags: ["ai", "personal", "software", "technology"]
 ---
@@ -38,17 +38,13 @@ Then two things wore out.
 
 Feedbin’s development felt slow, and its website felt old in the hands. I can live with a plain interface—I couldn’t live with one I avoided. Whenever the Mac was closed, reading meant the website, and the website made me put it off.
 
-And Reeder changed. In 2024 Rizzi released a new app on a subscription and renamed the old one _Reeder Classic_. The new Reeder doesn’t track unread items. It remembers your position in a timeline and syncs it through iCloud, and support for Feedbin, Feedly, and the other sync services isn’t planned, because a position and an unread state are different things. I read his announcement as the end of the app I loved. Rizzi says Classic isn’t discontinued and still gets updates, but the new app is clearly where his energy goes.
-
-{/* TODO: link Silvio Rizzi’s announcement blog post here, if you find it, and adjust the sentence above to what it actually says. */}
+And Reeder changed. In 2024 Rizzi released a new app on a subscription and renamed the old one _Reeder Classic_. The new Reeder doesn’t track unread items. It remembers your position in a timeline and syncs it through iCloud, and support for Feedbin, Feedly, and the other sync services isn’t planned, because a position and an unread state are different things. I read his announcement as the end of the app I loved. To be fair, Rizzi [says](https://reederapp.com/help/) the old version isn’t discontinued: it [remains available as Reeder Classic](https://reederapp.com/classic/) for people who prefer a traditional RSS reader, and it still gets updates. But the new app is clearly where his energy goes.
 
 I gave the new Reeder a fair chance. I subscribed for a year and stopped using it after a few weeks. I don’t want a position. I want to know what I haven’t read. 🙄
 
 So in 2025 I left both. I still had a year of Feedbin paid, and I closed the account in May 2026.
 
-[Inoreader](https://www.inoreader.com/) was next. The website is pleasant, I’ll give it that. The limits are not. On the Pro plan you get 50 filters—content filters and duplicate filters share one pool, and a filter you switched off still counts—and 30 rules. Anything more is a paid add-on. With a thousand sources, you hit that wall fast.
-
-{/* TODO: confirm how long you used Inoreader. The old draft said “about two years”, but you left Feedbin in 2025. */}
+By then, [Inoreader](https://www.inoreader.com/) was already running next to Feedbin. I first paid for it in December 2024 and used both in parallel for a while to compare them. After I left Feedbin, Inoreader was my only reader for about a year—roughly two years since that first payment. The website is pleasant, I’ll give it that. The limits are not. On the Pro plan you get 50 filters—content filters and duplicate filters share one pool, and a filter you switched off still counts—and 30 rules. Anything more is a paid add-on. With a thousand sources, you hit that wall fast.
 
 The native iPhone and iPad app was worse. It’s native, but it doesn’t follow Apple’s design, and it doesn’t have an original design with good usability like Reeder either. It looks cheap and feels bad. The tile view was the only one I could use, and it was okay. After years of Reeder, it was a huge step back. I stayed because the website was the least bad room left.
 
@@ -56,11 +52,11 @@ The native iPhone and iPad app was worse. It’s native, but it doesn’t follow
 
 Then not only the apps changed. The items did too.
 
-{/* TODO: one real morning. The date, the unread count when you opened Inoreader, and how many of those items were generated filler. Replace the bracketed sentence below. */}
+News sites started to publish much more than they used to. Many outlets now post the same story twice—a long version and a short one—and in the feed I can’t choose which one I get. I get both. Whether they write all of this with AI help, I don’t know for sure. But everybody seems to pump out more, faster, and each item looks like an article in the list until I open it.
 
-[One real morning, with a real unread count.] And I started to recognize the pattern. The same product announcement, rewritten eight times by eight websites that never touched the product. A tutorial that explains its title, and then explains it again. A “thought” that is three paragraphs of throat-clearing and a link. Each of them looked like an article in the list. Each cost me a click and a few seconds to find out it wasn’t one.
+At the same time, the blogs I care about post less. Sadly. The quiet people with their own websites, the reason I started with RSS in the first place, are the ones I hear from least.
 
-AI-written posts multiplied the number of things in my stream and did nothing for the number of things worth reading. A feed reader has always assumed that looking at an item is cheap. That assumption broke. My unread count stopped being a list of new posts and became a pile, with a few real sentences buried somewhere inside.
+So the ratio flipped: more items, fewer worth reading. A feed reader has always assumed that looking at an item is cheap. That assumption broke. My unread count stopped being a list of new posts and became a pile, with a few real sentences buried somewhere inside.
 
 I still believe the feed is the right pipe. I stopped believing I should look at every item that comes down it, in order, with my own eyes, as if it were still 2013.
 
@@ -69,8 +65,6 @@ I still believe the feed is the right pipe. I stopped believing I should look at
 So I built my own reader. And yes, the man who left Feedly because he didn’t need its AI built a reader that runs every item through a model. The difference is who the AI works for.
 
 I had two reasons. In May I wrote that I wanted to [look much deeper into Pi](/writing/guide-to-agentic-coding/) and learn how to build my own harness. [Pi Durable](https://earendil.com/posts/pi-durable/) is Earendil’s experimental harness for long-running agents: the conversation and the work live in SQLite, a crash resumes where it stopped, and closing a client interrupts nothing. I wanted to learn it on a real project. And I had watched IndyDevDan build a news agent on that harness—one that sorts stories into hype, facts, and signal.
-
-{/* TODO: confirm this is the video that inspired you (you asked “What video?”). If it’s another one, replace the YouTube ID and the caption. */}
 
 <Figure
   caption="IndyDevDan, on the durable agent that curates news as hype, facts or signal."
@@ -81,7 +75,7 @@ I had two reasons. In May I wrote that I wanted to [look much deeper into Pi](/w
 
 His code is [pi-durable-news-agent](https://github.com/disler/pi-durable-news-agent). Hotaru is not that project. It’s a feed reader I run myself, with that idea at its heart: every item gets a judgment, and the judgment is allowed to be wrong, because I can say so.
 
-{/* TODO: how long the build took, and how many tickets or commits. The public history on `oss` starts on 12 November 2026 with 203 commits, but it may be squashed. Check the Linear project, then add one sentence here. */}
+I started on 12 November 2026. About three weeks later, it’s public.
 
 The name is Hotaru (<Ruby base="蛍" text="ほたる" />). It means _firefly_—small lights in the dark, which is exactly what I want from a thousand feeds. The mascot is an old man in a night-blue robe who rides an open book through the night sky, a paper lantern in one hand and a cup of tea in the other. He’s never in a hurry. That’s the right attitude toward a feed reader.
 
