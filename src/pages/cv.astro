@@ -76,12 +76,82 @@ const description = 'The resume of Stefan Imhoff, Senior Software Engineer from 
 				<Headline>Professional Experience</Headline>
 
 				<div class="mbe-12">
+					<Subheadline className="font-semibold">Senior Frontend Engineer</Subheadline>
+					<div class="mbe-2 flex items-center justify-between">
+						<div class="leading-none">
+							<strong
+								><TextLink href="https://www.bookingtime.com">bookingtime</TextLink
+								></strong
+							>
+						</div>
+						<div class="no-common-ligatures italic">
+							Hamburg, Germany / May 2026 – Present
+						</div>
+					</div>
+					<Text>
+						<em>
+							Frontend engineer for an online appointment-booking platform; project
+							lead and sole engineer for the company’s new design system.
+						</em>
+					</Text>
+					<UnorderedList>
+						<ListItem>
+							<strong>Led the rebuild of the company design system</strong> on React 19,
+							Tailwind CSS v4, Base UI and shadcn/ui, with <strong
+								>81 component families</strong
+							>, multi-tenant theming and three new packages (Formik adapter,
+							carousel, sortable), in <strong
+								>72 merged pull requests over 11 weeks</strong
+							>.
+						</ListItem>
+						<ListItem>
+							<strong>Raised automated test coverage eightfold</strong>, from 550 to
+							<strong>4,420 unit tests</strong> and from 13 to <strong
+								>936 Storybook tests</strong
+							>
+							with an axe accessibility check on every story, reaching 96% statement coverage
+							and
+							<strong>zero accessibility violations</strong>.
+						</ListItem>
+						<ListItem>
+							<strong>Shipped 9 product features</strong> across calendar, customer and
+							configuration apps, including serial bookings of up to 20 appointments, notification
+							opt-outs, night-time message suppression and an A4 print view.
+						</ListItem>
+						<ListItem>
+							<strong>Cut Storybook start-up time by 9.7×</strong> (3:34 min → 22 s) by
+							resolving packages from source and compiling stories on demand.
+						</ListItem>
+						<ListItem>
+							<strong>Introduced agentic engineering to the team</strong>, making
+							<strong>34 repositories</strong> ready for AI coding agents, building shared
+							skills and giving internal talks on Claude Code, skills and subagents.
+						</ListItem>
+						<ListItem>
+							<strong>Defined the design system’s i18n architecture</strong> in an architecture
+							decision record, replacing 110 hard-coded English defaults with a provider-backed
+							German/English label catalog.
+						</ListItem>
+						<ListItem>
+							<strong>Co-authored the company-wide move from Asana to Linear</strong>,
+							setting up the workspace and writing six role-specific onboarding
+							guides; the team switched over within two weeks.
+						</ListItem>
+						<ListItem>
+							<strong>Strengthened frontend security</strong> in a team review of 46 repositories,
+							documenting about 190 findings, writing the remediation roadmap and fixing
+							a high-severity issue.
+						</ListItem>
+					</UnorderedList>
+				</div>
+
+				<div class="mbe-12">
 					<Subheadline className="font-semibold">Senior Software Engineer</Subheadline>
 					<div class="mbe-2 flex items-center justify-between">
 						<div class="leading-none">
 							<strong><TextLink href="https://www.xing.com">XING</TextLink></strong>
 						</div>
-						<div class="no-common-ligatures italic">Remote / Mar. 2020 – Present</div>
+						<div class="no-common-ligatures italic">Remote / Mar. 2020 – Apr. 2026</div>
 					</div>
 					<Text>
 						<em>
@@ -344,12 +414,17 @@ const description = 'The resume of Stefan Imhoff, Senior Software Engineer from 
 					</ListItem>
 					<ListItem>
 						<strong>Leadership & Mentoring:</strong> Lateral Leadership, Onboarding Programs,
-						Technical Writing, Cross-functional Collaboration.
+						Technical Writing, Cross-functional Collaboration, Agentic Engineering Enablement.
 					</ListItem>
 				</UnorderedList>
 
 				<Subheadline className="font-semibold">Technologies & Tools</Subheadline>
 				<UnorderedList className="mbe-0 mbs-5 list-none! p-0">
+					<ListItem>
+						<strong>Agentic Engineering:</strong> Claude Code (Skills, Subagents, MCP), Codex,
+						Cursor, Pi Agent, Pi Durable, OpenCode, Grok, Grok Bot, GitHub Copilot, Orca,
+						Rex, Herdr, Prompt Engineering.
+					</ListItem>
 					<ListItem>
 						<strong>Languages:</strong> TypeScript, JavaScript (ES6+), HTML5, CSS3, PostCSS,
 						CSS Modules, Sass/SCSS.
@@ -362,8 +437,7 @@ const description = 'The resume of Stefan Imhoff, Senior Software Engineer from 
 						<strong>Testing & Analysis:</strong> Jest, Cypress, Component Scanners, Metabase.
 					</ListItem>
 					<ListItem>
-						<strong>DevOps & AI:</strong> Git, GitHub Actions, Docker, Jenkins, GitHub Copilot,
-						Claude Code, Codex, OpenCode, Pi Agent, Prompt Engineering.
+						<strong>DevOps:</strong> Git, GitHub Actions, Docker, Jenkins.
 					</ListItem>
 					<ListItem>
 						<strong>Design:</strong> Figma, Sketch, Adobe Creative Suite, Affinity.
