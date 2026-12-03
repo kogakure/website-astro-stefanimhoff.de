@@ -1,0 +1,285 @@
+---
+title: Hotaru goes open source
+subtitle: A firefly lantern against a flood of generated news
+slug: hotaru-goes-open-source
+date: 2026-12-04
+draft: true
+author: Stefan Imhoff
+description: I got tired of rented feed readers and built Hotaru, a self-hosted reader that scores every item for Signal, Facts and Hype, learns what I care about, and runs as one Docker container.
+tags: ["ai", "personal", "software", "technology"]
+---
+
+I have used an RSS reader since at least 2005. The first one was Google Reader. The number of sources has only gone up. I follow about a thousand of them now. Blogs, release notes, papers, and the quiet people who still publish on their own site.
+
+No one can watch a thousand websites a day. I can’t. A reader can.
+
+That is the whole argument for RSS, and it has not changed since I wrote [The Return of the News Feed](/writing/rss-news-feed/) in November 2022. A social network decides what you see, when you see it, and whether the person you followed is allowed to reach you. A feed does none of that. The file updates. Your reader fetches it. You read it, or you don’t.
+
+The rest of this post is what happened when every reader I rented stopped being a reader, and what I built instead.
+
+## Google tried to bury the format
+
+Google Reader launched in 2005, and for a while it was how a lot of us read the web. On 1 June 2007 Google bought FeedBurner, the company sitting in the middle of a huge number of those feeds, already able to put advertising in them. The price was never officially disclosed. The point, from Google’s side, was distribution and ads.
+
+A reader who fetches a feed on their own terms is a bad customer for that business. You don’t scroll for the next hit. You don’t come back because an algorithm hid the post. On 13 March 2013 Google announced that Reader would shut down on 1 July 2013. Usage had declined, they said, and the company wanted fewer products. RSS is also awkward to meter. Both can be true. I know which one I felt.
+
+FeedBurner lingered. On 14 April 2021 Google said that from July the service would go into maintenance. The feeds would keep being served. Email subscriptions, the detailed analytics, and most of the tools around them would not. A product Google had bought in order to own, left on life support.
+
+I moved.
+
+## The rented years
+
+Feedly was the obvious next door. In that 2022 essay I wrote that I had been a customer since 2013, and that I had already switched to Feedbin the year before. The first half of that still matches what I remember: years of Feedly, as a reader.
+
+The product changed under me. Prices climbed. The generous parts of the cheap plans shrank. What grew was the other business. Feedly now sells market intelligence to companies, and the team plans on that side of the site are priced in the thousands of dollars a month. A security team may want that. I wanted to read blogs. I had stopped being the customer they were building for.
+
+Feedbin fetched, and I read in Reeder, Silvio Rizzi’s app, on the Mac and on the iPhone and iPad, for years. The split was the right shape. Unread meant unread. A star meant I would come back.
+
+Two things wore out.
+
+Feedbin’s development felt slow, and the website felt old in the hands. I can live with a plain interface. I could not live with one I avoided. If the Mac was closed, reading meant the website, and the website made me put it off.
+
+Then Reeder changed. Rizzi released a new app, on a subscription, and the old one was renamed Reeder Classic. The new Reeder does not keep an unread state. It remembers a position in a timeline and scrolls you back there. It syncs through iCloud. He has said support for Feedbin, Feedly and the other sync servers is not planned, because a position and an unread flag are different facts. He has also said Classic is not discontinued, and that he kept it for people who still want a traditional reader. What I experienced was the app I loved stepping aside. I don’t want a position. I want to know what I have not read. 🙄
+
+With Feedbin unpleasant on the web, and the Reeder I actually used no longer the room I read in, I left both. The year was [year?].
+
+Inoreader was next, for about two years. The website is pleasant. I will give it that. The limits are not. On the Pro plan, as Inoreader documents it now, you get 50 filters — content filters and duplicate filters share one pool, and a filter you switched off still counts — and 30 rules. More is an add-on. A reader with a thousand sources hits a wall like that. The native iPad and iPhone app was the other half. I was never really happy there. I stayed because the website was the least bad room left.
+
+## The flood
+
+Then the items changed, not only the apps.
+
+AI-written posts multiplied the number of things in the stream and did nothing for the number of things worth reading. The same announcement, rewritten eight times. A tutorial that explains its title and then explains it again. A “thought” that is three paragraphs of throat-clearing and a link. Linear reading, the old contract of a feed reader, assumes that looking at an item is cheap. It stopped being cheap. The unread count became a pile, with a few real sentences buried in it.
+
+I still believe the feed is the right pipe. I stopped believing I should review every item that comes down it, in order, with my own eyes, as if it were 2009.
+
+## A lantern, and a name
+
+So I built my own.
+
+I can name both reasons. I wanted to learn [Pi Durable](https://earendil.com/posts/pi-durable/), Earendil’s harness for agents that keep going after the laptop is closed. The conversation and the work live in SQLite. A crash resumes. The clients are windows onto that, and closing a window interrupts nothing. And I had watched IndyDevDan build a news agent on the same harness, one that sorts stories into hype, facts and signal.
+
+<Figure
+  caption="IndyDevDan, on the durable agent that curates news as hype, facts or signal."
+  size="wide"
+>
+  <YouTube id="OLqP8jxJ0Wc" />
+</Figure>
+
+That video is the spark. The code he published is [pi-durable-news-agent](https://github.com/disler/pi-durable-news-agent). Hotaru is not that project. It is a reader I run myself, with that idea in the middle: every item gets a judgement, and the judgement is allowed to be wrong, because I can say so.
+
+The name is Hotaru (<Ruby base="蛍" text="ほたる" />). It means firefly. Small lights in the dark. The mascot is an old man in a night-blue robe, with a paper lantern and a firefly in it. He drinks tea. He sits on a book. He is not in a hurry, which is the correct attitude toward a thousand feeds.
+
+<Image
+  caption="Hotaru. Night-blue robe, firefly lantern, tea."
+  src="/assets/images/posts/hotaru-mascot.webp"
+  alt="An old man in a night-blue robe sits on an open book in a starry sky, holding a glowing paper lantern with a firefly on it and a cup of tea, surrounded by fireflies."
+  size="wide"
+/>
+
+Hotaru 0.1.0 is open source as of today. The license is the GNU Affero General Public License, version 3 or later. There is no hosted Hotaru. You run it, on one small server, and you bring your own key if you want the models. The name and the artwork, including the old man, are not covered by that license.
+
+The screenshots below are the public ones, with demo sources. They are not my library.
+
+The site is [hotaru.rocks](https://hotaru.rocks). The code is on [GitHub](https://github.com/kogakure/hotaru).
+
+## The stream
+
+RSS and Atom. YouTube channels. GitHub releases. A web page that has no feed. A JSON API. A single link, pasted. OPML in, OPML out. One stream. Day and night, and a keyboard shortcut for the things I do a hundred times.
+
+<Image
+  caption="The stream at night, ordered For you. Each card has the three scores, a few check icons, and a reason for its rank."
+  src="/assets/images/posts/hotaru-stream.webp"
+  alt="Hotaru's stream in dark mode, three cards with images, keywords, Signal, Facts and Hype bars, and a Why score."
+  size="wide"
+/>
+
+Each source is fetched as often as it posts. The interval is a third of the median gap between its recent posts, held between 15 minutes and a week. A source quiet for 90 days is checked weekly until it speaks again. A source that fails backs off, and after enough failures it is still checked weekly, so a feed that returns can come back on its own. On a library of about a thousand sources that is roughly 3,600 fetches a day. Checking every one of them every hour would be about 24,500. Most of a library is asleep. Pretending otherwise is how you annoy every server you read, including your own.
+
+Newest first stays the default. I did not throw out the old contract. I put a better one next to it.
+
+Before any ranking, a gate can hold an item back when it is not worth the stream. A source marked to always show stays visible, and it is still scored. Mute rules run even earlier. A muted item never reaches a model, so junk I have already named costs nothing.
+
+## Three scores
+
+Every item with enough text gets three scores, from 0 to 100.
+
+**Signal:** worth acting on. **Facts:** the claims are the kind you can check, a primary source, a number, a name, release notes. **Hype:** marketing, and the sludge.
+
+<Image
+  caption="Signal, Facts and Hype, on the cards."
+  src="/assets/images/posts/hotaru-scores.webp"
+  alt="A slide defining Signal as worth acting on, Facts as true but not urgent, and Hype as marketing and noise, above two stream cards."
+  size="wide"
+/>
+
+The scores come from one call to a small decision model, jev, through OpenRouter. It reads the extracted article, the first 2,400 characters, not the feed’s two-line excerpt. Several questions ride in that one call, and the text is billed once. If jev fails, GPT-6 Luna answers the same questions in four steps, 0, 33, 67 or 100, instead of a continuous score. Under 50 characters, there is nothing to judge. The card shows no bars, which is the honest version of “I don’t know.”
+
+The stream can be sorted by Signal, by Facts, or by least Hype, and the floors and ceilings are part of the address, so they can be bookmarked. A bound applies to the unread count and to Mark all as read. Hiding the sludge in the list and leaving it in the badge would be a joke at my expense.
+
+## For you, and a reason
+
+For you is an order, not a second inbox I am then obliged to empty. It weighs keywords, the weight of the source, the three scores, how many of my sources carry the same story, and how fresh the item is. One point doubles an item’s standing. Freshness spends a point per half-life. The default half-life is a day. Six hours keeps it close to the news. A week lets a good post from last Thursday beat a shrug from this morning.
+
+The rank is computed when the stream is read, from the weights as they are then. Nothing is stored. Move a slider and the next load is the new order.
+
+<Image
+  caption="How much each part counts. Off, or up to three times, in quarter steps."
+  src="/assets/images/posts/hotaru-ranking.webp"
+  alt="Hotaru ranking settings, with sliders for keywords, source weight, Signal and Facts, each at times one."
+  size="wide"
+/>
+
+Every card in that order says why. “Why? +1.2” opens the breakdown: which keyword helped, whether the source is weighed more or less, what the scores did, what freshness cost. Points that help are firefly-coloured. Points that hurt are ember. A rank I cannot explain to myself is a rank I don’t want.
+
+## Questions I actually have
+
+Signal, Facts and Hype are the questions I started with. They are not the only ones.
+
+A check is a question I write. Up to ten. Three kinds. Yes or no: “Is this sponsored?” A scale between two ends, from two steps to ten: “Left or right?” A choice, up to eight options: “Which camp?” Each answer is an icon on the card. Colour is never the only signal. The name says the words. “Sponsored: Yes · 92 % Yes.”
+
+A scale that does not fit the item is asked twice. A review of camera lenses is neither left nor right. If the question fits less than half the time, the icon stays off. A fake neutral in the middle would be a lie with a colour on it.
+
+A draft can be tried on the ten newest items before it is saved. Nothing is stored. The preview costs a fraction of a cent. A new check applies to items judged from then on. Change what the question asks, and the old answers are dropped, because they answered a different question.
+
+{/* IMAGE: Settings → Checks, dark mode, 2×. A scale check with two named ends, its icon and colours, and the preview of answers on the ten newest items. Demo items only. No account name. */}
+
+A check can sort the stream, and it can bound it, one check at a time. The same rule as the score bounds: the unread count follows.
+
+## It learns, and you can take it back
+
+Two buttons sit on every card. More of this. Less of this. A downvote can say why, once: not my topic, bad source, or clickbait. Saying why is optional. Press the same vote again and it comes off.
+
+The vote does not reorder the stream in that second. Once a day, a taste review looks at what I did since the last one. A keyword moves 5 per net vote, at most 10 in a single review, and it stays between −100 and +100. A source moves by a tenth once it has two net votes in the same direction, and it stays between 0.1 and 2. “Not my topic” moves the keywords and leaves the source alone. “Bad source” does the opposite, and harder. “Clickbait” docks the source and leaves the words.
+
+Small moves are applied. From four net votes up, a larger move is only proposed. It waits for Apply or Dismiss. Every applied change has Undo, and the undone line stays in the log, struck through. I want to see what I changed my mind about.
+
+Up to eight recent votes, four liked and four disliked, go back to the gate as examples. The model may lean toward them. It does not get to pretend it invented my taste.
+
+{/* IMAGE: Settings → Taste, dark mode, 2×. The change log with one applied keyword move and its Undo, and one proposed change with Apply and Dismiss. */}
+
+There is a duller number I trust more than a feeling. How often the model’s labels and mine agreed, overall, and per week for the last eight. If that column falls over, the questions are wrong, or I am. I would rather see it.
+
+## One card when it is the same news
+
+When several sources report the same thing, the stream keeps one card. The others are a count: “+2 sources.” The story page is a timeline. The first report, then each source that picked it up, by the day it was published. A later item joined either because it was the same link, or because jev judged it the same story. Those are different reasons, and the page says which.
+
+Follow a story, and coverage that arrives after your last look is marked new, on the card and on the page, until you open it. The title you see is the first item you are allowed to see. Someone else’s subscription does not leak into your timeline.
+
+{/* IMAGE: a story page, dark mode, 2×. The first report, then two later sources on the following days, each marked same link or same story. Demo items only. */}
+
+Some of those stories get a claim check. It reads the item and up to four other reports already in the stream, the ones I follow, nothing fetched from the open web. Each claim comes back supported, disputed or unverified, with the items it is leaning on. The scores on the card stay as the gate wrote them. The Facts part of the rank moves: up to +0.3 when the claims hold, down to −0.6 when they don’t. On its own, this runs only for an item that already shares a story, only among the day’s stronger items, and only a few times a day. From the reader I can ask, up to twenty checks in a day, the automatic ones included.
+
+A claim check compares what I already subscribed to. It is not a court, and it is not a web search that invents a citation. I have read enough tools that “verify” by writing a source that does not exist. This one may only point at texts it was given.
+
+## An agent next to the feeds
+
+The chat lives in a panel, and it is one conversation. Every open client sees the same one, live, because the steps were stored before they were shown. A restart resumes it, or says it was interrupted. The model is Claude Haiku 5.5 through OpenRouter, unless `CHAT_MODEL` names another. A message over the monthly budget is refused. A message without the right to use a key is refused. The cost of an answer lands in the same ledger as the pipeline.
+
+The agent can search and read. It can change a keyword because I said “more about typography.” Deleting waits until I confirm. The change is logged, and I can undo it.
+
+It can also show a view instead of a paragraph. A view is a spec, checked against a schema, never a blob of HTML. A list of cards, one story, a comparison of a few items, a table, a chart, a keyword cloud. Card titles, summaries and images are looked up from the stream. A table or a chart may carry numbers the agent wrote. I can pin a view, up to fifty, and a pinned view fills in today’s items the next time I open it.
+
+<Image
+  caption="The agent, asked what was worth reading, and the view it pinned beside the chat. A change to a keyword waits for Confirm."
+  src="/assets/images/posts/hotaru-agent.webp"
+  alt="Hotaru's agent chat beside a pinned view with a bar chart of items by topic and a keyword cloud."
+  size="wide"
+/>
+
+The current stream filters can be pinned as a view without asking anyone. The agent is how I get a chart I had not thought to build. It is not a gate in front of the lists I already know how to ask for.
+
+On a phone the panel is still hidden. Pinned views work there. The terminal has the same chat.
+
+## Where a good item goes
+
+I don’t do my reading inside the reader forever. What I want to keep goes where it went when I was piping a rented reader through n8n, the pipeline I described in [From Bookmark to Brain](/writing/bookmark-to-brain/).
+
+Hotaru sends an item to [Raindrop](https://raindrop.io/), to [Readwise Reader](https://readwise.io/read), and to [MyMind](https://mymind.com/). From a button in the reader. From a rule: words, a source, a YouTube Short or a live stream, and then star it, mark it read, or file it. Or from routing. Save to Raindrop, or star, and a long read or a video can go on to Reader, and the rest can go to MyMind. A long read is a reading time. 230 words a minute, five minutes unless I change it. I nearly had a model decide “long.” A model would have read the same two facts, length and type, and charged me. The function is a few lines. It can stay a few lines.
+
+Each account is connected per person. The tokens are encrypted with the auth secret. The API never hands them back.
+
+## A budget, with a number on it
+
+Every model call is written down. The stage, the item, the model that actually answered, the tokens, and what OpenRouter charged. The month is the calendar month in the reader’s time zone. The default budget is $10. The amount I was aiming at is a few dollars, and under €10. Set the budget to zero and the paid stages stay off.
+
+<Image
+  caption="Spend against the budget. Past the line, the models stop. The public demo here is a few cents of ten dollars."
+  src="/assets/images/posts/hotaru-cost.webp"
+  alt="A cost panel showing a few cents of a ten-dollar AI budget used, and a note that reading continues when the budget is spent."
+  size="wide"
+/>
+
+When the month’s spend reaches the budget, fetching and reading continue. The paid stages are skipped, and those items can be run again next month. A call already in flight is allowed to finish, so a month can end a few cents over. That is a cheaper surprise than a bill that arrived while I was asleep.
+
+Anyone who is not the admin brings their own OpenRouter key, or they get a plain reader. The instance key is not a shared purse. A key of your own is still fenced by your budget. I have watched a loop spend money while the kettle boiled. The fence stays.
+
+<Image
+  caption="Stats for the public demo: what arrived, what was opened, which sources are healthy, and the same spend."
+  src="/assets/images/posts/hotaru-stats.webp"
+  alt="The Hotaru stats page at night, with counts for items arrived, opened and starred, source health, and AI spend against the budget."
+  size="wide"
+/>
+
+The costs page shows today, this month, a forecast from the last seven days, and the price per stage and per model. The extra questions in a check ride inside the gate’s call, so their share is an estimate, and the estimate is shown on its own line. I would rather see a labeled estimate than a single number with the interesting part stirred in.
+
+## The other doors
+
+The website is the full reader, and it installs as an app. Push is off until it is turned on. New items wait about 90 seconds and leave as one notification. “5 new items from 3 sources.” One item names itself. I can limit that to sources I marked, and to a minimum Signal, 25, 50 or 75. Items with no score stay quiet when a minimum is set. The unread count can sit on the icon. On an iPhone or iPad the push exists for Hotaru added to the Home Screen. That is Apple’s rule for web apps.
+
+{/* IMAGE: an iPhone home screen with Hotaru installed, an unread badge on the icon, and one grouped push. No titles from a real subscription list. */}
+
+The command line is `npx @kogakure/hotaru`. It needs Node 22 or newer. It reads the stream, searches, stars, labels, and can send one message to the agent. `hotaru tui` is the reader full screen in a terminal. Score bars, a reading column, search, and the same chat, including the confirm panel when a change is waiting. `hotaru mcp` gives a local agent — Pi, Claude Code, Codex — the tools, over stdin. A read-only token gets the six tools that look. Deleting, pausing and muting stay in the app, where there is a confirm button and a log. Feed text is fenced and labeled as data. That lowers the chance a malicious post instructs an agent on my laptop. It does not remove the chance. The token should be the smallest one that works.
+
+{/* IMAGE: hotaru tui, night theme, 2×. Rows of the stream with unread marks and Signal, Facts and Hype bars, status line showing live. Demo titles only. */}
+
+The extension finds the feeds on the page in front of me and follows them, in Chrome and in Firefox. It does not read, and it does not notify. That belongs in the app. A right-click on a link can subscribe. The feeds are discovered by the server, the same way the app does it, so a YouTube channel is a YouTube channel and not a guess.
+
+[Chrome Web Store](https://chromewebstore.google.com/detail/hotaru/kgkepekhehnlmlbjgggobfjgcnoffham) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/hotaru_feeds/)
+
+{/* IMAGE: the extension popup, 2×, on a public blog, listing the feeds it found, with a name field and Follow. The server address is a generic example, not a real host. */}
+
+<Image
+  caption="The web app, the CLI, the terminal UI, MCP, and the extension. One server behind all of them."
+  src="/assets/images/posts/hotaru-clients.webp"
+  alt="The Hotaru mascot beside a signpost, and a panel listing the web app, CLI, TUI, MCP server, and the Chrome and Firefox extension."
+  size="wide"
+/>
+
+## One process, two databases, one container
+
+Hotaru is a SvelteKit app on Node, in one process. That process serves the pages, the API, and the work. A separate worker was the obvious picture, and it is the wrong one. SQLite wants one writer. Pi Durable wants one writer, on its own file. Live updates are an in-memory counter, which is only true if one process is counting. A second replica would be a bug with a load balancer in front of it.
+
+Two SQLite files sit on a volume. `hotaru.db` is the app. Sources, items, weights, the ledger, full-text search, via Drizzle. `durable.db` is Pi Durable. Pipeline tasks, and the agent’s conversation. They are backed up separately. Lose the durable file, and the batches that pointed at it are marked failed and can be run again. The reading data is still there.
+
+Fetching is a loop, once a minute, not a durable task. A fetch can run twice. The worst honest result is a `304`. Paying a model twice is another kind of mistake, so the judgement is durable. New items are queued per person, batched up to 25, and each batch is one task with a phase per stage.
+
+Extract the article. Then the gate: one jev call for whether it is worth showing, for the three scores, and for my checks. Then keywords. Then the same-story judgement. Then a summary, from GPT-6 Luna, with DeepSeek V4.1 Flash behind it if Luna fails. Then, for a few items, the claim check. Each phase is a checkpoint. A crash resumes at the stage it was in. A finished call is stored before the stage returns, so the resume does not pay for it again. A call cut off mid-flight does get paid again. OpenRouter billed both. The ledger says so.
+
+Clients do none of this. The browser, the terminal, the CLI and a local agent read state and submit requests. Close the tab. The batch continues. That was the property I wanted from the harness, and it is the property the reader has.
+
+Sign-in is Better Auth. Sessions for the browser, API tokens for everything else, scoped to read, to write, or only far enough to follow a feed. The browser’s changes go through the same API as the CLI. A test fails when a page walks around it.
+
+It runs as one Docker container. About a gigabyte of RAM while it is up, about two while the image builds. Docker Compose 2.24 or newer. A domain, Caddy if you want it to fetch the certificate, and two variables that must exist before the process will start: the public URL, and a long random secret. Without an OpenRouter key it is a feed reader and nothing more. That is a legitimate way to run it.
+
+```sh
+git clone https://github.com/kogakure/hotaru.git && cd hotaru
+cp .env.example .env
+docker compose -f compose.yaml -f compose.caddy.yaml up -d --build
+```
+
+Coolify, and a proxy you already operate, are in the [self-hosting guide](https://hotaru.rocks/docs/self-hosting/).
+
+Mute rules are the least glamorous part, and the one I use the most. Up to two hundred. A word, a phrase, a source, a Short. The editor says how many items the rule would hide before I save it. The same shape, again up to two hundred, can star, mark read, or send an item on. Inoreader had taught me what a cap of a few dozen feels like on a large library. Two hundred is still a cap. It is a person’s cap, and the items behind it never become a line on the bill.
+
+## What stuck
+
+I started this to learn a harness. The harness was the small part.
+
+Durability is a log, a single writer, and the discipline to store a result before showing it. It is not a longer prompt. A pipeline that can crash has to know which calls it has already paid for, or the retries become the bill. A rank should be computed when the page is read. Store it, and every change of mind needs a migration, and the migration will be skipped, and the reader will be lying.
+
+The older lesson is the one the thousand sources were always pointing at. Quiet feeds should be allowed to sleep. I should be allowed to say “less of this” without filing a ticket with a company. The models are a pair of glasses. The feeds were the library.
+
+Hotaru is version 0.1.0. It is self-hosted, and it is AGPL. I can read it, change it, and run it on the day the next landlord of my reading decides the format is bad for business.
+
+[hotaru.rocks](https://hotaru.rocks) · [the code](https://github.com/kogakure/hotaru) · [Chrome](https://chromewebstore.google.com/detail/hotaru/kgkepekhehnlmlbjgggobfjgcnoffham) · [Firefox](https://addons.mozilla.org/firefox/addon/hotaru_feeds/) · `npx @kogakure/hotaru`
