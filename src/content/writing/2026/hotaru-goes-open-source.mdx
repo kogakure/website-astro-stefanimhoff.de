@@ -139,7 +139,19 @@ A _check_ is my own question, asked of every new item: “Is this sponsored?” 
 
 Every scale and every choice is asked twice: does the question fit this item at all, and if so, what’s the answer? A review of camera lenses is neither left nor right. When it’s less than 50 % likely that the question fits, the icon stays off—a fake neutral in the middle would be a lie with a color on it. Before I save a check, I can try it on my ten newest items.
 
-{/* IMAGE: Settings → Checks, dark mode, 2×. A scale check with two named ends, its icon and colours, and the preview of answers on the ten newest items. Demo items only. No account name. */}
+<Image
+  caption="Four checks, each with its question, its kind, and what it costs a month."
+  src="/assets/images/posts/hotaru-checks.webp"
+  alt="Hotaru's list of checks at night: Sponsored as yes or no, Politics, AI stance and Depth as five-level scales, each with its question, an estimated monthly cost, and an On switch."
+  size="wide"
+/>
+
+<Image
+  caption="A new check: name, kind, the two answers, which answer is bad, and an icon. Try it on recent items before you add it."
+  src="/assets/images/posts/hotaru-checks-new.webp"
+  alt="The New check form in Hotaru, with the name Sponsored, the kinds yes or no, scale and choice, fields for what no and yes read as, color options, a grid of icons, and the buttons Try on recent items and Add check."
+  size="wide"
+/>
 
 ## It learns, and I can take it back
 
@@ -147,15 +159,32 @@ Every card has two buttons: _More of this_ and _Less of this_. A downvote can sa
 
 The vote doesn’t reorder the stream on the spot. Once a day, a taste review looks at what I did and nudges my keyword and source weights in small steps. Larger changes are only proposed and wait for me to apply or dismiss them. Every applied change has an Undo, and undone changes stay in the log, struck through. I want to see what I changed my mind about.
 
-{/* IMAGE: Settings → Taste, dark mode, 2×. The change log with one applied keyword move and its Undo, and one proposed change with Apply and Dismiss. */}
+<Image
+  caption="A daily taste review: ten votes and one label nudged fifteen keywords, a few points each."
+  src="/assets/images/posts/hotaru-taste.webp"
+  alt="Hotaru's Reviews log at night, with a Review now button and an entry for December 3 listing keywords such as Humor, Architecture, Typography and Philosophy, each moved by five or ten points."
+  size="wide"
+/>
 
 There’s a duller number I trust more than a feeling: how often the model’s labels and mine agreed, overall and per week for the last eight weeks. If that column falls over, either the questions are wrong, or I am.
+
+<Image
+  caption="How often the AI agrees with my labels, per week for the last eight weeks."
+  src="/assets/images/posts/hotaru-taste-agreement.webp"
+  alt="A Hotaru panel at night reading 67 percent, 10 of 15 verdicts, above eight weekly bars from October 12 to November 30, with values only in some weeks."
+  size="wide"
+/>
 
 ## One story, and its claims checked
 
 When several of my sources report the same news, the stream shows one card with “+2 sources.” The story page is a timeline—the first report, then every source that picked it up, by day—and it says whether an item joined because it had the same link or because jev judged it the same story. If I follow a story, new coverage is marked until I look.
 
-{/* IMAGE: a story page, dark mode, 2×. The first report, then two later sources on the following days, each marked same link or same story. Demo items only. */}
+<Image
+  caption="One story from three sources. The first report is marked, and a post with a different link joined as the same story."
+  src="/assets/images/posts/hotaru-story.webp"
+  alt="A Hotaru story page at night titled Joint statement on transition to post-quantum cryptography, with a Follow story button, a timeline of three items from OpenAI, Hacker News and johndcook.com, each with a short summary, and the coverage by source."
+  size="wide"
+/>
 
 Some stories also get a claim check. It compares an item’s main claims against up to four other reports in the same story, from sources I follow, and marks each claim as supported, disputed, or unverified. Nothing is fetched from the web, and a claim may only cite the texts it was given. That’s deliberate. I’ve seen enough tools that “verify” by inventing a source that doesn’t exist. The check moves the Facts part of the rank, and it leaves the scores on the card alone.
 
@@ -200,15 +229,30 @@ I don’t do all my reading in the reader. What I want to keep goes where it wen
 
 The website is the full reader, and it installs as an app. Push notifications are off until I turn them on. Then new items are collected for 90 seconds and arrive as one notification—“5 new items from 3 sources”—and the unread count can sit on the app icon. On an iPhone or iPad, that works for Hotaru added to the Home Screen. That’s Apple’s rule for web apps.
 
-{/* IMAGE: an iPhone home screen with Hotaru installed, an unread badge on the icon, and one grouped push. No titles from a real subscription list. */}
+<Image
+  caption="A push on the lock screen, and the unread count on the icon. Hotaru, added to the Home Screen."
+  src="/assets/images/posts/hotaru-push.webp"
+  alt="Two iPhone screens on a night-blue wallpaper: a lock screen with a Hotaru notification about a new ArchDaily post, and a home screen with the Hotaru icon in the dock showing 47 unread."
+  size="wide"
+/>
 
 In a terminal, `npx @kogakure/hotaru` reads, searches, stars, and labels, and can send a message to the agent. `hotaru tui` is the full reader in the terminal, including the same chat. `hotaru mcp` gives an agent—Pi, Claude Code, Codex, or Grok Bot—the tools. Deleting, pausing, and muting stay in the web app and the CLI, and feed text reaches the agent fenced and labeled as data. That lowers the risk that a malicious post instructs an agent on my laptop. It doesn’t remove it, so the token should be the smallest one that works.
 
-{/* IMAGE: hotaru tui, night theme, 2×. Rows of the stream with unread marks and Signal, Facts and Hype bars, status line showing live. Demo titles only. */}
+<Image
+  caption="hotaru tui: the unread stream with Signal, Facts and Hype bars, and live in the status line."
+  src="/assets/images/posts/hotaru-tui.webp"
+  alt="The Hotaru terminal UI in a dark terminal window, listing unread items with numbers, titles, sources, small Signal, Facts and Hype bars and their age, with live and 47 unread in the status line."
+  size="wide"
+/>
 
 The browser extension for [Chrome](https://chromewebstore.google.com/detail/hotaru/kgkepekhehnlmlbjgggobfjgcnoffham) and [Firefox](https://addons.mozilla.org/firefox/addon/hotaru_feeds/) finds the feeds on the page in front of me and follows them. It doesn’t read or notify; that belongs in the app.
 
-{/* IMAGE: the extension popup, 2×, on a public blog, listing the feeds it found, with a name field and Follow. The server address is a generic example, not a real host. */}
+<Image
+  caption="The extension on this blog: two feeds found, both already followed."
+  src="/assets/images/posts/hotaru-extension.webp"
+  alt="The Hotaru browser extension popup, Follow in Hotaru, listing two RSS feeds found at www.stefanimhoff.de, each marked Following with a link to open it in Hotaru."
+  size="wide"
+/>
 
 <Image
   caption="The web app, the CLI, the terminal UI, MCP, and the extension. One server behind all of them."
