@@ -253,14 +253,14 @@ Cinematic 16:10 illustration, no text, no letters, no logo. Warm Ghibli-like wat
 
 ## Only you can fill in
 
-- **`[year?]` (line 44):** the year you left Feedbin and Reeder. My guess is **2024**: the new Reeder shipped in September 2024, and “about two years” of Inoreader ends about now. _From Bookmark to Brain_ (April 2026) already mentions Inoreader. Confirm it.
-- **Reeder Classic:** the announcement you remember, with a link, or a choice of the neutral wording (#10).
-- **Feedly:** whether you remember specific price increases, with years (#9).
-- **The flood:** one real morning, with a real unread count and a kind of generated post you learned to recognise (#6).
-- **The build:** when you started (the video is from 19 Oct 2026), how many weeks it took, and how many tickets or commits (#11).
-- **Your current source count:** an exact number, as in 2022 (“817”), or keep “about a thousand”.
-- **Inoreader’s iPad/iPhone app:** one concrete annoyance instead of “I was never really happy there”.
-- **Screenshots to take** (demo account, dark mode, 2×; no hostname, no real subscriptions):
+- **`[year?]` (line 44):** the year you left Feedbin and Reeder. My guess is **2024**: the new Reeder shipped in September 2024, and “about two years” of Inoreader ends about now. _From Bookmark to Brain_ (April 2026) already mentions Inoreader. Confirm it. - ANSWER: I left probably in 2025, but had a year of subscription left. I closed my Feedbin account in May 2026.
+- **Reeder Classic:** the announcement you remember, with a link, or a choice of the neutral wording (#10). ANSWER: It was probably the official blog post of the author. I even subscribed to his new Reeder for a year, but just couldn't get used to it and stopped using it after a few weeks.
+- **Feedly:** whether you remember specific price increases, with years (#9). ANSWER: I remember, they moved more and more features behind a higher tier and I even upgraded and payed 12-14 € per months at some time.
+- **The flood:** one real morning, with a real unread count and a kind of generated post you learned to recognise (#6). ANSWER: I can give that tomorrow.
+- **The build:** when you started (the video is from 19 Oct 2026), how many weeks it took, and how many tickets or commits (#11). ANSWER: What video? How long the project took can be probably seen in Linears project.
+- **Your current source count:** an exact number, as in 2022 (“817”), or keep “about a thousand”. ANSWER: A thousand is fine.
+- **Inoreader’s iPad/iPhone app:** one concrete annoyance instead of “I was never really happy there”. ANSWER: Its badly build, its native but not Apple Design, but at the same time not original and good usability like Reeder. It looks cheap and feels bad. The only view I could use was the tile view; it was okay. But it was a huge backstep to Reeders experience.
+- **Screenshots to take** (demo account, dark mode, 2×; no hostname, no real subscriptions): ANSWER: I can do this
   - Settings → Checks: a scale check with its preview on the ten newest items.
   - A story page: first report, two later sources marked same link or same story, and the claim check.
   - Optional, only if you keep those sections: Settings → Taste, the iPhone home screen with badge and push, the TUI, the extension popup.
