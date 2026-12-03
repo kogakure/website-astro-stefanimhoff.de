@@ -187,3 +187,23 @@ A mountain of blank papers wears a giant empty badge shape; he stamps the neares
 ```text
 Cinematic 16:10 illustration, 1600×1000, no text, no letters, no numerals, no logo. Warm Ghibli-like watercolour. Hotaru, the old man in the night-blue robe with gold trim, round glasses, rosy cheeks, white moustache and wild wispy hair, stands at the foot of a ridiculous mountain of blank paper sheets in a night garden. An enormous empty circular badge, like a smooth stone disc with no marking, is stuck in the mountainside. He presses his glowing firefly lantern against the nearest sheet as if it were a stamp, eyes squeezed shut in delight, one foot lifted. Fireflies laugh in the air around him. Deep indigo night, warm lantern yellow, soft Ghibli pigment, dramatic and silly, absolutely no text, no numbers, no letters.
 ```
+
+### 1b. The news tsunami (variations of 1)
+
+```text
+Cinematic 16:10 illustration, 1600×1000, no text, no letters, no logo. Warm Ghibli-like watercolour in the spirit of Hokusai's Great Wave. On a small wooden jetty at night stands Hotaru, a small cheerful old man with a round face, rosy cheeks, closed smiling eyes, round glasses, a white bushy moustache, wispy white hair and a night-blue robe with a thin gold hem. Behind and above him rises a towering typhoon wave, ten times his height, made entirely of churning blank newspaper pages, magazine sheets and paper scraps, its crest curling into claw-like spray of flying paper. He holds up a glowing paper lantern with a firefly silhouette cut into its shade, and the wave bends and parts around the warm light as if hitting an invisible wall. A few real fireflies glow calmly inside the lantern's halo. Dramatic low angle, storm clouds, deep night blue, firefly yellow, the scale is epic but his calm smile makes it funny. No text, no writing on the pages.
+```
+
+```text
+Cinematic 16:10 illustration, 1600×1000, no text, no letters, no logo. Warm Ghibli-like watercolour, epic disaster-movie composition. A coastal hill at night during a typhoon: a colossal tsunami of paper, thousands of blank pages, folded leaflets and paper boats, rushes in from the sea toward a lone little figure. Hotaru, the small old man in a night-blue robe with a gold hem, round glasses, white bushy moustache and wild wispy hair whipped by the wind, plants his sandals on the rock, one hand holding his tea cup, the other raising a glowing paper lantern with a firefly mark. A cone of warm yellow light cuts a calm, clear path through the roaring paper wall, and inside it fireflies float peacefully. Rain streaks, flying paper, deep indigo and stormy teal, firefly yellow at the centre. Dramatic and funny. No text anywhere, no letters on the paper.
+```
+
+### 4b. One small crate, old village (variations of 4)
+
+```text
+Cinematic 16:10 illustration, 1600×1000, no text, no letters, no signs, no logo. Warm Ghibli-like watercolour. A windy autumn night on a grassy hillside above an idyllic old Japanese village: wooden houses with dark tiled roofs, a small shrine with a red torii, terraced rice fields, a river with a stone bridge, warm lights in paper windows. Hotaru, a small cheerful old man with round glasses, rosy cheeks, a white bushy moustache, wispy white hair and a night-blue robe with a thin gold hem, sits on one humble wooden crate tied with rope, as if his whole library fits inside it, his tea cup balanced on the lid. A swirling storm of blank pages spirals across the sky above the village, but he raises a glowing paper lantern with a firefly mark and the pages curve away from him. Fireflies orbit the crate like tame stars. Wide sky, deep night blue, firefly yellow, cosy and dramatic at once. No text, no signs.
+```
+
+```text
+Cinematic 16:10 illustration, 1600×1000, no text, no letters, no signs, no logo. Warm Ghibli-like watercolour, like a small seaside town from a Ghibli film. Night, stormy but warm: on the stone steps above a little harbour town with crooked wooden houses, laundry lines, lanterns and a tiny train crossing a bridge, Hotaru, the small old man in a night-blue robe with gold trim, round glasses, white moustache and wind-blown wispy hair, sits on a single wooden crate tied with rope. A gale of loose blank pages and paper scraps blows in from the sea and swirls over the rooftops; he holds up his glowing firefly lantern, cheerful and unbothered, a cup of tea in the other hand. A few fireflies circle him; the town's windows glow the same warm yellow as his lantern. Deep night blue, firefly yellow, funny and cinematic. No text, no signs, no writing anywhere.
+```
