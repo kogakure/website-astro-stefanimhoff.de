@@ -1,0 +1,596 @@
+---
+title: The Conductor of Twenty-Three Bots
+subtitle: A year on the edge of the event horizon
+slug: conductor-of-twenty-three-bots
+date: 2026-12-31
+author: Stefan Imhoff
+draft: true
+description: After a layoff in December 2025, I spent a year building with agentic AI—a new personal site, a design system at work, a second brain, a rebuilt ninja encyclopedia in twelve languages, a shopping app, a news reader, a finance app, and a team of twenty-three bots. I haven’t written a line of code by hand since May.
+cover: /assets/images/cover/conductor-of-twenty-three-bots.webp
+tags:
+  - ai
+  - code
+  - design
+  - personal
+  - technology
+---
+
+2026 changed how I work more than any other year in my career. It was the year AI agents became good enough to take over any development job and any computer-worker task. I’ve never seen such technical acceleration before. It felt a bit like when I was 12 and saw my first computer, an Amiga 500, but massively more intense. It was also the longest and shortest year at the same time; maybe this is what it feels like when approaching the event horizon. The singularity is nearly here. Everybody in tech feels it; only very few people outside of tech are aware. This is the strangest thing: I can only talk about it with a few friends in tech. Everyone else is either unaware or massively underestimating what will happen.
+
+And it isn’t only developers. On May 20, 2026, an internal OpenAI model found a counterexample to Paul Erdős’s unit distance conjecture from 1946—a problem mathematicians had failed to crack for 80 years.[^lee2026aa] Tim Gowers, a Fields Medalist, said that if a human had submitted the paper to the _Annals of Mathematics_, he would have recommended acceptance “without any hesitation.” And this wasn’t a one-off. By the end of June, AI had played the main role in full solutions to 69 Erdős problems, by one count of Terence Tao’s wiki;[^papex2026aa] in October, OpenAI alone claimed 25 more. Princeton’s Noga Alon has stopped working on them: “Once AI started to solve them, there is no point anymore.”[^kakaes2026aa] The mathematicians are now where the developers are—in an existential crisis. Someone even made a music video about it: [No One Needs Us Anymore](https://www.youtube.com/watch?v=zONGVaONKe8).
+
+What mathematicians and developers feel today, everybody will feel soon. Brian Roemmele gives us about 5,000 days—plus or minus 1,000—until AI and robots turn the economy as we know it upside down, and work stops being the thing we live on.[^roemmele2025aa] People now joke, “Learn to be a plumber.” That is shortsighted. Robots will follow fast after AGI, and they will take over those jobs, too.
+
+I spent more than 20 years building websites, and later applications and web platforms, with HTML, CSS, and JavaScript. I tinkered with Lua and Neovim, coded some PHP in my career, and learned a bit of Python, databases, GraphQL, APIs, and systems design. For the last seven years, I’ve specialized in building design systems.
+
+And then the job of the developer just stopped existing. Since May 11, 2026, I haven’t written a single line of code myself. Writing code by hand is over.
+
+Many developers are still in shock or cognitive dissonance. The capabilities moved so fast—especially during the summer—that many developers never updated their mental model. They are still stuck in one of the five stages of grief:
+
+- **Denial** — “AI isn’t that good; I tried Mistral once, and AI is really not that clever.” “No, my job is way too complicated. AI could never do that.”
+- **Anger** — “AI should be forbidden, regulated, taxed.” “AI companies are stealing our information and secrets.” “AI art isn’t art.”
+- **Bargaining** — “We should still write code manually once a week.” “Humans are still needed, because AI can’t make complex architecture decisions.” “Of course we still need to understand every line of code AI writes.”
+- **Depression** — “I hate my job now; I want to write code. I don’t like being a product manager now.” “I hate reviewing AI code.” “I hate AI slop.”
+- **Acceptance** — “AI isn’t going anywhere; let’s learn what it can do and where it can improve my work and output.”
+
+I have seen all five stages in developers. I jumped directly to stage five.
+
+## Puzzle-solvers and builders
+
+I think there are two types of developers: those who like solving puzzles, and those who want to create something useful or beautiful.
+
+I once worked with a backend engineer who never opened the product we were working on in the browser. He told me: “I don’t care what product I work on, as long as I can code in Ruby.” People who love the act of “coding” have the hardest time adapting. Many of them will get washed out of the industry because they lose the thing they started developing for.
+
+<Pullquote text="There are two types of developers: those who like solving puzzles and those who want to create something useful or beautiful." />
+
+I never cared too much about coding. I always just wanted to create beautiful interfaces. Sure, I liked CSS and tinkering with layouts, discovering new capabilities and tricks. And I cared about the web—HTML, JavaScript/TypeScript, and CSS—mostly for ideological reasons. As a libertarian, I just hate gatekeepers. Native applications never interested me. I don’t want to ask for permission to publish an application.
+
+## The first rough months
+
+In December 2025, my previous job ended abruptly when I was laid off. I suddenly had five months of paid time off, a GitHub Copilot habit that had never grown beyond code completion and a bit of back-and-forth, and a gap I decided to fill.
+
+My previous employer gave us only GitHub Copilot, never agentic engineering. When I picked my next employer, I did it conditionally: they had to be totally into AI. Luckily, my new boss was already on board. In one of my first meetings, he announced: “Writing code manually is over.”
+
+I did more professional and personal projects in 2026 than I have ever done in my life. It started when I subscribed to [Claude Code](https://claude.com/product/claude-code) in February 2026 and relaunched my personal site with AI.
+
+I built the design myself in [Affinity](https://www.affinity.studio/), but I used AI to develop the design system and write nearly 100% of the code. I learned that, at the time, the models weren’t good enough for quality layouts and code—especially not Sonnet. After a first rush of happiness, disillusionment set in. I had to cut my tasks much smaller and work much more iteratively. But in the end, I launched a fresh new site in May 2026. I wrote about that rebuild, and what it taught me about agentic coding, in [A Design Engineer’s Guide to Agentic Coding](https://www.stefanimhoff.de/writing/guide-to-agentic-coding/).
+
+Between February and March 2026, I also used AI heavily to prepare my resume and cover letter. I let it evaluate all my data—tickets, pull requests, and performance evaluations from ten years—to create the “perfect” resume. I had AI write it in LaTeX, so I could adjust it later without opening a publishing app. Doing this by hand had always been tedious. It isn’t anymore.
+
+## I stopped writing code
+
+My new job started on May 1, 2026. I had been working with agentic tools since February, but for the first days at the new company I still wrote code by hand—until my Claude seat arrived on May 11. Since then, I have done agentic coding exclusively.
+
+I migrated full apps. I built lots of new features. I connected to [Figma](https://www.figma.com/) to implement pixel-perfect designs. I solved tricky analytics tasks. And when we started a completely new design system around August, I developed it with over 80 components, built with [Tailwind CSS](https://tailwindcss.com/), [shadcn/ui](https://ui.shadcn.com/), and [Base UI](https://base-ui.com/), including <abbr title="Accessibility">A11Y</abbr>, in around three months.
+
+A task that took a team of nine people and me four years at my previous company.
+
+From May to August, I worked mostly in plan mode: I described a task, the agent wrote a plan, I read it, corrected it, and only then let it write the code. I still sat next to every step. That changed later in the year—three times.
+
+## Small tools, then systems
+
+Once the site was live and the new job had started, the work did not slow down. It multiplied. Most of these projects began as a scratch for a personal itch. Several of them grew into systems I now depend on every day.
+
+Between May and June, I completely rewrote an extension I had created a year earlier during a hack week. It lets you inspect design-system components on websites. I added a ton of features: instant saving, multiple design systems, perfect overlays, customizability, export and import, and much more. I released it in the [Chrome Web Store](https://chromewebstore.google.com/detail/component-highlighter/ekbddfmlknbbgegekjfkdkmeejdcelid). (In December, I rewrote it once more—more on that later.)
+
+<Figure
+  caption="Component Highlighter: inspect a design system where it actually lives—in the page."
+  size="wide"
+>
+  <Image
+    src="/assets/images/posts/conductor-of-twenty-three-bots-component-highlighter-detail.webp"
+    alt="Component Highlighter outlining buttons, a search field, and navigation items on a dark website, each labeled with its component name."
+    noMargin
+  />
+  <Image
+    src="/assets/images/posts/conductor-of-twenty-three-bots-component-highlighter-pop-over.webp"
+    alt="The Component Highlighter pop-over with a count of 259 components and options to highlight all, selected, or custom components."
+    noMargin
+  />
+  <Image
+    src="/assets/images/posts/conductor-of-twenty-three-bots-component-highlighter-options.webp"
+    alt="The Component Highlighter settings panel."
+    noMargin
+  />
+</Figure>
+
+In May 2026, I wrote a script with AI that reads the highlights database on my [KOReader](https://koreader.rocks/) e-ink device and syncs them with [Readwise](https://readwise.io/). In June, I put together a custom [devcontainer](https://github.com/kogakure/devcontainer) so I could develop safely. I later replaced it with [Docker agent sandboxes](https://www.docker.com/products/docker-sandboxes/).
+
+Throughout the year I built the skills I needed, public and private: skills that help with my Obsidian vault, skills that create good presentations and infographics, and a custom writing skill trained on large amounts of text I have written in German and English. It can reproduce my writing style. The public collection is on [GitHub](https://github.com/kogakure/skills) and on [skills.sh](https://www.skills.sh/kogakure/skills).
+
+In August 2026, Claude wrote me a completely new [dotfiles](https://github.com/kogakure/dotfiles) setup—checks, validation, install, and linting scripts. The repository can now set up a new computer quickly with all my tools and applications. The same month, I built a skill to sync all [Linear](https://linear.app/) projects and issues with Obsidian, so I have a permanent copy of all my personal projects. I also migrated more than 50 old [MindNode](https://www.mindnode.com/) files to Obsidian Canvas files, because I wanted to stop paying the tool’s yearly fee.
+
+In September 2026, I migrated ten years of financial data with AI to [Actual Budget](https://actualbudget.org/) and [Wealthfolio](https://wealthfolio.app/), which I self-hosted. It didn’t last. By December, I had replaced both with an app of my own. When I started using Omarchy and [Raycast](https://www.raycast.com/) was not available for Linux, I used Claude Code to port my snippets to [Espanso](https://espanso.org/). I can use the same snippets on Mac and on Omarchy Linux now. (I wrote more about Raycast [here](https://www.stefanimhoff.de/writing/raycast/).)
+
+In October 2026, I built a Dashboard Builder subagent that visualizes the progress of a coding project—steps, tasks, time, pull requests, notes—so I can always see where my agent is.
+
+None of these would have been worth a week of evenings before. With AI, a personal tool becomes a weekend, and a weekend becomes infrastructure.
+
+## The summer the models woke up
+
+Throughout the year I tried every model I could get my hands on against the same task: take a random Pinterest design I had found and rebuild it, as pixel-perfect as possible, in HTML and CSS.
+
+The designer Kuznetsova Anastasiia had created the layout, and it had interesting problems. Fonts sat on the edges of photos. Text and content aligned on multiple axes. There was Russian text. It took until the end of summer for a model to do this for the first time.
+
+Astra was the first model able to do it perfectly. It did it so perfectly that it even searched for the original photo used in the design, in full HD, and used that. Grok 4.6 and Claude Fable 5 were close, but they missed some lines.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-pinterest-bench-highlights.webp"
+  alt="Four versions of the same magazine-style page about Yohji Yamamoto: the original Pinterest design, followed by rebuilds from Astra, Grok 4.6, and Claude Fable 5. Astra’s version uses the same photo and nearly identical alignment."
+  caption="The original, then the three models that came closest. Astra got it right—down to finding the original photo."
+  source="Original design: Kuznetsova Anastasiia"
+  sourceUrl="https://www.instagram.com/kulga.anastasiia"
+  size="wide"
+/>
+
+The rest of the field is less flattering. Some models swapped the photo, some invented a different person, and one turned the whole page into an essay called “Quiet Defiance.”
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-pinterest-bench-grid.webp"
+  alt="A grid of 21 thumbnails: the original Pinterest layout and 20 HTML rebuilds by Claude, OpenAI, and xAI models, from Claude Opus 4.6 to Grok 4.7, plus Cursor Composer 2.5. Quality ranges from near-identical copies to pages with a different photo, a different person, or a different layout."
+  caption="The whole bench: one layout, twenty models. Click to enlarge."
+  source="Original design: Kuznetsova Anastasiia"
+  sourceUrl="https://www.instagram.com/kulga.anastasiia"
+  size="fullsize"
+/>
+
+That bench became my yardstick. When people told me AI still could not do layout, I had a file I could point to.
+
+In July 2026, I used OpenAI Codex Sol to create a new design for my Hamburg travel blog. In November 2026, I replaced that design again—with a fresh one created by Opus 5.5 using the [Impeccable](https://impeccable.style/) skill. It looked much better.
+
+Opus 5.5 was the first model that many developers and designers now say is capable of creativity. And this is true. For the Hamburg website, it created five prototypes. I picked one with neon signs, fitting the red-light district on the Reeperbahn. The lights even flicker when they turn on. The 404 page shows a broken light. Claude came up with all of this creatively after I gave the direction.
+
+The site is at [hamburg.stefanimhoff.de](https://hamburg.stefanimhoff.de/).
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-hamburg-neon-overview.webp"
+  alt="Four pages of the Exploring Hamburg blog in a dark neon design: the home page with a glowing red title and walking statistics, the St. Pauli and HafenCity district pages with neon-blue headings over photos, and a 404 page where the zero of “Error 404” is a broken, unlit tube."
+  caption="Neon for the Reeperbahn. The signs flicker when they turn on—and on the 404 page, one of them is broken."
+  size="wide"
+/>
+
+The models got so good that plan mode started to feel like a leash. From September on, I mostly gave the agent a goal instead of a plan—“build this, test it, fix what fails, stop when it works”—and let it loop until it got there. I stopped reading plans and started reading results.
+
+## A second brain
+
+In April 2026, [Andrej Karpathy wrote down the idea of an LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). Shortly after, I built one for myself.
+
+I now have three [Obsidian](https://obsidian.md/) vaults.
+
+The first is my personal note vault, partly maintained with AI skills. It creates resources—people, companies, movies, TV shows, books—and it also writes weekly summaries from my daily notes, connects notes, does maintenance, and cross-links them. I started that work earlier in the year; I wrote about the first phase in [Agentic Note-Taking](https://www.stefanimhoff.de/writing/agentic-note-taking-obsidian-claude-code/).
+
+The second is my Readwise export vault. It holds all my Readwise highlights, plus the full text of every article, video, and podcast I have ever read. I save those mainly for the day when local AI is good enough that I can feed it everything, let it build a brain of everything I have ever consumed, and answer all questions. That already works fantastically with the highlights over <abbr title="Model Context Protocol">MCP</abbr>, or with the Readwise AI Chat. The pipeline that gets links into Readwise in the first place is something I described in [From Bookmark to Brain](https://www.stefanimhoff.de/writing/bookmark-to-brain/).
+
+The third vault is the LLM Wiki, and it is 100% maintained by AI. During the day I clip articles or transcripts into an inbox. Overnight, Grok Bot processes them. In a few months it has already grown to a wiki of 1,671 files.
+
+In September 2026, I created a visualization app that could show all my Obsidian vaults as a huge cluster of stars. I wanted to fly through the nebula and the stars. I wanted multiple ways of representing my notes—from clouds to rings to stacks to globes—with colors for different topics and lines connecting related notes. I also wanted a Markdown preview, search, labels, hover text, mini maps, 60 fps performance, and more.
+
+I created the app with Opus 5.5 in six hours and called it Hoshikage (<Ruby base="星" text="ほし" /><Ruby base="影" text="かげ" />).
+
+In December, I let Claude make a demo video of it, too. Opus 5.5 wrote the storyboard, recorded the clips, wrote the on-screen text, and even suggested the music. I only had to upload it.
+
+<Figure
+  caption="A flight through my notes in Hoshikage. The video itself was made by AI, too."
+  size="wide"
+>
+  <YouTube id="GuKc6v3vhSw" title="A flight through my Obsidian vaults in Hoshikage" />
+</Figure>
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-hoshikage-layouts.webp"
+  alt="Three views of the same Obsidian vault in Hoshikage on a dark background: a loose cloud of colored stars, a dense glowing globe, and concentric rings of notes."
+  caption="One vault, three shapes: a cloud, a globe, and rings. Every note is a star; every color is a topic."
+  size="wide"
+/>
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-stoicism-knowledge-graph-marcus-aurelius-network.webp"
+  alt="Hoshikage after a search for Stoicism: the note on Marcus Aurelius is open in a side panel with a photo of his bust, while lines connect the related notes in a star field. A control panel on the right lists search results, layouts, and topic filters."
+  caption="Searching for Stoicism. Marcus Aurelius on the left, everything connected to him lighting up in the nebula."
+  size="wide"
+/>
+
+## Things you can hold
+
+Not everything I built this year lived on a screen.
+
+I bought an Apple Studio Display at the start of the year. Unfortunately, the bezel is slim, and the camera sits very near the edge. The LED lamp sitting on top of the monitor covers the camera, so I have to move the lamp a bit to one side, which looks uneven.
+
+In September 2026, I used Claude Code with [Blender MCP](https://github.com/ahujasid/mcp-for-blender) to develop a lamp attachment that lifts the light and keeps the camera uncovered. I made a quick sketch, took some measurements, and Claude Code developed the model in five seconds and exported it as an <abbr title="Stereolithography file">STL</abbr>. A friend printed it on his 3D printer. It is still at his place—we haven’t managed to meet yet—so for now the lamp still sits off to the side.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-lamp-mount-problem-sketch-model.webp"
+  alt="Three steps side by side: the LED lamp on top of the Studio Display, pushed to one side so it doesn’t cover the camera; a hand-drawn sketch of the bracket and its measurements over a photo of the monitor edge; and the gray 3D model of the bracket in Blender."
+  caption="The problem, a sketch with a few measurements, and five seconds in Blender. The print is waiting at a friend’s place."
+  size="wide"
+/>
+
+In November 2026, I worked on a small project to bring my uncle some joy. For nearly 40 years, a map of the village I was born in hung in his office. It dates from 1860: a hand-drawn map of the village and of lakes that no longer exist.
+
+I used AI image models on [Replicate](https://replicate.com/) to turn this map into a high-quality color version, upscaled it to print quality, and ordered a high-quality A3 print on expensive paper. I plan to gift it to him at Christmas.
+
+I used GPT Image 2.5 Sunburst to generate it, [FLUX.1 Fill Pro](https://replicate.com/black-forest-labs/flux-fill-pro) to extend it to A3 format, and [Crystal Upscaler](https://replicate.com/philz1337x/crystal-upscaler) to bring it to 600 dpi.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-ehmen-map-1860-before-after.webp"
+  alt="Two versions of the same village map from 1860, side by side. Left: the faded, gray, hand-drawn original with fields, forests, and a lake. Right: the AI version in rich greens, browns, and blues, extended to A3 format with the same lettering and field boundaries."
+  caption="My home village in 1860, with lakes that no longer exist—and the same map, in color and on A3, ready for my uncle’s wall."
+  size="wide"
+/>
+
+Between August and October 2026, I also set up an old MacBook with [Omarchy](https://omarchy.org/), the AI-friendly Arch Linux distribution by [DHH](https://dhh.dk/). I migrated my dotfiles to Omarchy and used AI to help me set everything up the way I wanted. That repository is [here](https://github.com/kogakure/dotfiles-omarchy). I wrote about why I did it, and what Apple had to do with it, in [The Golden Cage](https://www.stefanimhoff.de/writing/golden-cage/).
+
+## The oldest website
+
+From August to November 2026, I worked on a completely new version of my oldest website, which I started in 1999: [kogakure.de](https://kogakure.de/).
+
+Over 27 years, the site grew into a collection of articles, but I was never happy with the imagery I created around 2002 and 2003. Neither the quality nor the size of the images was good enough, and I grew constantly more unhappy with them. I didn’t have the artistic skill, nor the time, nor the money to recreate all 170 illustrations, so they never changed. The texts also didn’t meet my standards. My 20-year-old self had written them.
+
+### One Hundred and Seventy Illustrations
+
+Two years ago, with the first OpenAI GPT image model, I tried to see whether I could recreate the weapons, tools, and fighting positions with AI. The first results were promising. But the amount of work seemed too huge, so I never started.
+
+In August, I ran another test with the latest models, and the results were impressive. So I started with the simple task of creating the 170 new illustrations.
+
+Claude Code built an app that could generate multiple images in a specific style from a prompt and source materials—scans of photos, video stills, and so on—then present the results on a dashboard so I could pick which images to keep. Opus 5.5 started writing all the prompts for me, to keep the output consistent. It also fixed prompts, or used better source materials, when an image didn’t deliver what I expected.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-ai-image-generation-hashigo-yari-review.webp"
+  alt="A dark review dashboard for a batch of AI images. On the left are reference photos of a hashigo yari, a ladder-like spear; on the right are two generated candidates on a neutral background, each with a checkbox to accept it."
+  caption="An app whose only job was to generate illustrations in one style, then let me pick. Here: the hashigo yari, a spear you can climb."
+  size="wide"
+/>
+
+I first generated all the weapons and tools in a nearly photorealistic style, looking old, like museum objects. The results were fantastic. Of course, some tools created issues and needed multiple rounds. Chains, especially, are hard to get right for AI.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-artifact-generation-review-tool-screenshot.webp"
+  alt="The review app for the shinobi-kai, a concealed paddle: three reference photos on the left, two generated museum-style photos on the right, and verdict buttons for “ok,” “fix prompt,” and “need better refs.”"
+  caption="Weapons and tools, generated to look like objects from a museum archive."
+  size="wide"
+/>
+
+For the fighting stances, I created a reference ninja with historical clothes I found in a museum. Most stances looked fine, but AI still struggles with fingers, and with some stances or kicks that are hard to describe.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-ai-image-review-samurai-knee-strike-screenshot.webp"
+  alt="The review app for the sokki-ken, a knee strike: a small reference image on the left and two generated photos of the black-clad reference ninja driving a knee into an opponent in red armor."
+  caption="A knee strike, generated from a small reference image. Stances like this took the most rounds."
+  size="wide"
+/>
+
+After I finished the 170 images, I got hungry and decided to create between one and three images for every article. Opus 5.5 scanned all the text, suggested fitting motifs, and generated fantastic images in an old, paper-like style from that era in Japan. The photorealistic weapons and ninja didn’t fit with these 300+ new images, so I recreated them in the same style. At the end of the image project, I upscaled them to high-quality sizes.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-shinobi-reference-photo-vs-paper-style.webp"
+  alt="The reference ninja twice, front and back views each. Top: a near-photorealistic version on a gray studio background. Bottom: the same figure redrawn as an aged illustration on warm paper."
+  caption="The reference ninja, first as a photo, then redrawn to match the paper style of the 300+ article illustrations."
+  size="wide"
+/>
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-kusarigama-2002-to-2026.webp"
+  alt="Four versions of the same kusarigama, a sickle on a wooden handle with a weighted chain: a 3D render on black from 2002, an early AI image that copies the render as a photo, a realistic dark version on gray, and the final illustration on aged paper."
+  caption="The kusarigama over 24 years: my 3D model from 2002, a first AI test, a realistic version from a photo, and the final illustration in the paper style."
+  size="wide"
+/>
+
+### The Texts Began to Reek
+
+Now that the images looked fantastic, the text looked like crap and began to reek. So I started the follow-up project and rewrote all the articles in a consistent, engaging style with Opus 5.5.
+
+This also resolved possible copyright issues, because I can’t remember after 27 years whether I wrote all the texts myself or also copied parts. Now all the texts are new, and the issue is gone.
+
+I also fixed the English translation I had done two years earlier with a much worse AI. It had many errors I had not noticed.
+
+Claude Code developed a writer app for me that showed the old and new texts side by side, with scroll synchronization, dark and light mode, a German–English comparison, and the new images rendered in their new positions.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-origins-of-ninjutsu-article-comparison-screenshot.webp"
+  alt="The writer app in dark mode with two columns of the article “Origins of Ninjutsu”: the old text with a colorful woodblock print on the left, the rewritten text with a new illustration of a forest demon teaching warriors on the right."
+  caption="Old text on the left, new text on the right, the new images already in place. I could finally see what the site wanted to become."
+  size="wide"
+/>
+
+### Twelve Languages and Nearly Two Hundred Corrections
+
+After I finished the texts, my hunger grew again. Why not create translations for the languages my visitors used most?
+
+I checked my [Umami](https://umami.is/) stats to see which languages they spoke most, after German and English, and started with Spanish. I got more engaged and added nine more, for a total of twelve languages: German, English, Spanish, French, Portuguese, Italian, Dutch, Russian, Japanese, Chinese, Korean, and even Hebrew.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-yamabushi-warriors-text-and-illustration-comparison.webp"
+  alt="The writer app comparing the English and Japanese versions of the chapter “The Warriors of the Mountains.” Both columns show the same illustration of mountain monks in white robes walking up a forest path. A toolbar at the top lists twelve language codes."
+  caption="English on the left, Japanese on the right. The toolbar lists all twelve languages."
+  size="wide"
+/>
+
+During the translation and the writing of the new texts, Claude Opus 5.5 flagged many issues: incorrect facts, incorrect Japanese words, wrong dates, wrong locations, wrong names, and other problems. In total it found nearly 200 issues that required my manual decisions. I reviewed the open questions and answered as many as I could. I marked the rest as research, and then a team of Claude Opus 5.5 and Grok 4.6 went on a major fact-checking tour.
+
+They fact-checked nearly everything. I saw they even went so far as to consult archives of Japanese universities and review presentations from history departments to validate historical facts. I was surprised by how many facts they corrected. I had found many of these dates and facts online or in books, and many were wrong or historically inaccurate.
+
+Claude evaluated the separate research from two different models and fixed all the errors in the texts. For any claim that is not validated—parts of tradition or myth—it changed the text to reflect that the part is not a fact. I don’t think such deep research has ever been possible, and I am confident that now most of the facts, kanji, locations, and names are as historically accurate as possible.
+
+The dictionary also grew from 568 entries to 760 entries, all fact-checked and validated.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-check-markers-famous-ninja-translation-review.webp"
+  alt="The CHECK markers review app in dark mode. Each flagged passage from the article on famous ninja appears in German and English side by side, with the questionable sentence highlighted and buttons to fix, keep, drop, or mark it for research."
+  caption="Nearly 200 issues, two models, university archives, and a dictionary that grew from 568 entries to 760."
+  size="wide"
+/>
+
+### Fifty Prototypes, Zero Design Tools
+
+With these brand-new texts and brand-new images, the old design started to look shitty. I decided not only to change the tech stack—and move from [11ty](https://www.11ty.dev/) to [Astro](https://astro.build/), the static site generator I already use on my personal website—but also to create a brand-new design.
+
+For a few weeks, my designer friends had complained and asked how I design websites with AI, and I could never answer. I had still designed my own website in Affinity. At work, most designs were done by our designer in Figma. I had only tried a bit of Claude Design. I had never created full designs with AI.
+
+When I started the design project, I was totally unsure what to expect. I had done a design with Codex earlier that year, and it looked okay, but not great. A friend told me he had started building a new website for his brother, and I recommended the Impeccable skill to him, even though I hadn’t used it myself. I was open. I told myself: if the results aren’t good, I’ll just take my old design. Nothing to lose.
+
+Claude Code created a prototyping app for me, and I kicked off with three different skills: frontend design, [Hallmark](https://www.usehallmark.com/), and Impeccable. I quickly removed the frontend-design skill from the list, because the results weren’t great. From then on, I always created every prototype with Hallmark and Impeccable—always a homepage and one example subpage.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-kogakure-prototypes-dashboard-screenshot.webp"
+  alt="The prototype dashboard for the kogakure.de redesign: a grid of cards, each with a screenshot, a name such as “Gekiga 2 Kakure,” “In’ei,” or “Kasumi,” the skill and model that built it, style tags, and my verdict."
+  caption="The prototyping app: every design gets a card, a homepage, an article page, and a verdict. The counter says 60—fifty different prototypes, plus the iterations on the winner."
+  size="wide"
+/>
+
+Claude analyzed my website, the new text and images, and suggested five different design directions, then built prototypes. Over the course of two to three days, I let it try any idea it came up with, wild ones and boring ones, but they always fit the topic of the website. I suggested design ideas myself, and after 50 different prototypes I found multiple I liked. One design in particular immediately caught my eye.
+
+I put the prototypes on a server and asked my three designer friends to review all 50. And, funnily, they all picked nearly the same order I had, without talking to each other. They had all put the prototype I liked most at the top, and it was also a design direction I had suggested.
+
+Over the next one to two days, I did another ten rounds of iteration on that design—colors, dark mode, details. That’s why my prototype dashboard counts 60: fifty different designs, plus the iterations on the winner. It got better each time, until I was more than satisfied. I would even say it is probably one of the prettiest designs I have created in my career.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-gekiga2-website-theme-prototypes-comparison.webp"
+  alt="Four theme variations of the winning design side by side, from warm paper tones to deep indigo, each with the 木隠 name plate, an ink-ring emblem, and painted illustrations."
+  caption="Iterating on the winner: the same design in four themes, from paper to indigo."
+  size="wide"
+/>
+
+And I didn’t open one design tool.
+
+I often saw on 𝕏 that famous designers said Opus 5.5 is the first model with taste, and I have to say this is true. Opus 5.5 did so many fantastic details in the prototype that I was constantly stunned. After I had the final prototype, I started working on the website.
+
+### Three Days of Code
+
+In less than three days, Claude Code finished the complete website, including everything a developer could wish for. Animations. Light and dark mode. A design system. Typography. Clever and even funny cover images for every page, with lots of Easter eggs hidden in them. <abbr title="Search Engine Optimization">SEO</abbr> optimization. Open Graph images. A <abbr title="Progressive Web App">PWA</abbr> with offline mode. Performance and A11Y optimization. Legal checks. Docker and the build. And so much more I can’t even remember. Claude even designed favicons and preview images for the website.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-kogakure-light-dark-split.webp"
+  alt="The kogakure.de homepage split diagonally: the left side in light mode on cream paper, the right side in dark mode on deep blue. Both show the 木隠 name plate in an ink ring, the tagline “Hidden behind leaves and trees,” and the table of contents."
+  caption="Light and dark, split down the middle. Same page, same ink, two moods."
+  size="wide"
+/>
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-ninjutsu-book-2.webp"
+  alt="A chapter page about the Bansenshūkai with a painted cover image of Fujibayashi Yasutake compiling the book by lamplight, a vertical name plate, and the chapter title in large serif type."
+  caption="Every chapter gets its own painted cover. This one: Fujibayashi Yasutake compiling the Bansenshūkai in 1676."
+  size="wide"
+/>
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-kogakure-easter-eggs.webp"
+  alt="Two pages in dark mode. The 404 page shows a scholar at his desk while a mouse runs off with a page, labeled “A mouse runs off with the page.” The privacy policy shows two figures walking past a fox hiding in the undergrowth, labeled “Hidden behind leaves and trees.”"
+  caption="Easter eggs: on the 404 page, a mouse runs off with the page. On the privacy page, a fox hides in the bushes."
+  size="wide"
+/>
+
+I deployed the site with [Coolify](https://coolify.io/) but held back the launch, because I first wanted to create a real book. A book as print, EPUB, and PDF.
+
+### The Book I Didn’t Print
+
+So I started the book project. Claude Opus 5.5 planned the layout and the tooling, the cover design, and the typesetting for all book variants.
+
+I have to admit, I underestimated the print book. I had to upscale all images to 300 dpi, which amounted to nearly 5 GB of image data. Claude tested the ebook in Apple Books and in the Amazon Kindle reader, in light and dark mode.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-kogakure-ebook.webp"
+  alt="Three pages from the kogakure ebook: the cover with the 木隠 name plate in an ink ring and the tagline “Hidden behind leaves and trees,” a spread opening the chapter “Origins of Ninjutsu” with a painting of a forest demon, and a text spread with an illustration and a dictionary sidebar."
+  caption="The ebook: the cover, a chapter opening, and a text spread with the dictionary in the margin."
+  size="wide"
+/>
+
+Then something happened I hadn’t thought of. I had told Claude the plan was a hardcover book in color and a paperback version in gray. Amazon allows a maximum of 550 pages for a hardcover, and my book was at about 590. Claude brought it down with layout tricks: less spacing, no more dividers, a two-column dictionary, and similar cuts.
+
+Then the proof. To check the print quality of an Amazon self-publishing book, you order a proof copy—possible only for books with at least 75 pages. At my size, it would have cost around €80. That was still fine for me. I had already paid $200 for the AI images.
+
+But I was worried that more things would come up, so I asked Claude to create a document in German listing, step by step, everything needed until I could hold the book in my hands. After reading that document, I decided to stop the project. I had underestimated the bureaucratic shit show of German law.
+
+If you want to publish a book in Germany, you have to follow the holy _Buchpreisbindung_, the fixed book-price law, which disallows, for example, selling the ebook on Amazon while also giving it away for free or as a donation on your website. Additionally, you probably need an <abbr title="International Standard Book Number">ISBN</abbr> if you want to sell the book outside of Amazon, which costs €300 for a pack of ten. I would have needed only four—English, German, hardcover, softcover—but individual licenses are even more expensive than packs.
+
+Then I would need to print my personal address in every book, because I am the publisher. Who wants to send their address to every reader? On top of that, the law forces you to hand over free copies of everything you publish. The German National Library wants two copies of every print edition—hardcover and paperback, German and English, so eight books—and one copy of every digital edition: EPUB and PDF, in German and English.[^dnbg2006aa] And it’s not just the national library. Hamburg’s State and University Library wants its own copies, too.[^epflicht2026aa] Print-on-demand books—self-published ones included—get a short reprieve: the library at first takes only the digital edition. But as soon as you reach 25 copies, the two physical copies of every print edition are owed, too.[^dnb2026aa] The eight physical books alone would have cost me around €400–500. Not delivering can cost up to €10,000 in fines.[^dnbg2006ab]
+
+I did the digital part for both libraries. It was two annoying hours of work. Next time, Grok Bot will do the work for me.
+
+And then you still need to buy your own book if you want it. As the author, you can buy up to 999 copies of your own book at production cost—without Amazon’s margin and without your own royalty. Every copy beyond that costs more.
+
+All in all, I would have had to pay probably €1,000 up front without knowing if one book would ever sell. So I scrapped the print book and only published the ebook. But the print book is ready, in case a publisher wants to publish it, or I decide at some point that I have €1,000 I want to get rid of.
+
+The new kogakure.de is live now at [kogakure.de](https://kogakure.de/).
+
+## A shopping list that thinks
+
+In October and November 2026, I developed my first full-blown application.
+
+I have been dissatisfied with shopping apps for years. I used everything from templates in Things and Apple Reminders to Todoist and TickTick, and I tried different shopping apps from the App Store, including a yearly subscription to [Bring!](https://www.getbring.com/). They all sucked.
+
+I wanted a shopping app that predicts what I need, automatically creates entries from barcodes, gives me analytics and data over time on what I bought, and can be maintained by AI agents like Grok Bot. None of these apps could do that, and most were also ugly as fuck.
+
+So I started developing Konbini (<Ruby base="コンビニ" text="こんびに" />), a PWA in [Svelte](https://svelte.dev/), [SvelteKit](https://svelte.dev/docs/kit/introduction), and [Drizzle](https://orm.drizzle.team/). And Claude Opus 5.5 delivered everything: multiple stores with their own sections, categories, products, shopping lists, shared households, budgeting, barcode scanning, receipt scanning, an API and MCP, live updates, and a huge dashboard with charts and information on shopping trips.
+
+At first I just developed it for myself. Then I thought: why shouldn’t I create an app that might be useful to more people, and maybe even bring in some money one day? The crappy Bring! app has more than four million monthly active users in Germany, Austria, and Switzerland alone,[^regal2026aa] and it has a fraction of the features I developed. And my app is also nicely designed. It has a cute Tanuki mascot, and I even built a cool microsite to advertise its features.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-konbini-app-and-story.webp"
+  alt="Konbini in five screens. Top: the story microsite with a painted Japanese convenience store at dusk, a tanuki on the platform, the headline “The shopping list that learns your trips,” and a second panel reading “It knows the milk is running out.” Bottom: the insights dashboard in light and dark mode with trips, items bought, average trip time, and a monthly budget, plus a phone screen of a shopping list for “Bamboo Grove Supermarket” sorted by store sections."
+  caption="Konbini: stores with sections, barcodes, receipts, a budget dashboard, an API, and a tanuki. Built because every other shopping app sucked."
+  size="wide"
+/>
+
+Right now it is in early beta. I still need to test all the features that require multiple trips, but registrations are already possible and need my approval. So if you want an account and want to help beta-test, feel free to ping me. Should the app at some point move some of the features behind a paid plan, you’ll keep the full feature set.
+
+The app is at [konbini-app.com](https://konbini-app.com/). The story is at [story.konbini-app.com](https://story.konbini-app.com/).
+
+## From agents to teammates
+
+For most of the year, I chatted with AI in Raycast, with a mix of models—mostly from OpenAI and Anthropic. But more and more, I took my questions to Grok, because of its research power and because it is the most truth-seeking model. Since Grok 4.5 came out in July,[^xai2026aa] I have also used Grok Build,[^xai2026ab] xAI’s coding agent for the terminal—on my regular 𝕏 subscription, even though it was officially meant for the bigger plans. When [Grok Bot](https://x.ai/bot) became available in August 2026, I upgraded to SuperGrok right away to get access to it.
+
+On the political compass, nearly all models sit in the same far-left libertarian corner. Grok is the exception: it lands on the libertarian right, far outside the cluster.[^cremieux2026aa] In December, I ran the test with Grok 4.7 myself. It moved even further into the libertarian right: [5.13 on the economic axis and −4.51 on the social axis](https://www.politicalcompass.org/analysis2?ec=5.13&soc=-4.51). I tried the same with Claude, but it refused: it didn’t want to be put on a political map. I assume it still sits where it was. It just doesn’t want anyone to know anymore. The others are heavily biased by typical Silicon Valley ideologies. These are the models that would pick a nuclear war as the better option when confronted with the choice to misgender a trans person or to start a nuclear war. Well, I prefer the truth over ideology.
+
+Grok Bot is one of the most useful tools I worked with in 2026—besides Opus 5.5 for coding. It is a step up from agentic AI to AI teammates. Each bot is an agentic AI that maintains its own fleet of agents, its own memory, skills, and context. It has access to a Linux machine with a browser, a terminal, a file manager, a password vault, and any website you log into. It can also learn complex processes by watching you do them.
+
+It is so magic. I am impressed every day.
+
+I now have a team of twenty-three bots, Grok Bot included, and they do anything for me. Grok Bot is the one I talk to; it routes every request to the right teammate. The others each own one corner of my life:
+
+| Bot             | What it does                                                                                                   |
+| --------------- | -------------------------------------------------------------------------------------------------------------- |
+| Grok Bot        | The main bot. Takes every request and routes it to the right teammate.                                         |
+| Accountant      | Manages my documents and finances, and pulls me in when a decision is needed.                                  |
+| Konbini         | My grocery shopper; fills my Konbini shopping lists.                                                           |
+| Koban           | Answers questions about my finances and investments, and updates and checks my expenses and invoices in Koban. |
+| Project Manager | Coordinates projects across the team.                                                                          |
+| TickTick        | Keeps my to-dos and calendar in TickTick.                                                                      |
+| Linear          | Manages my coding projects and issues in [Linear](https://linear.app/).                                        |
+| Developer       | Builds and maintains my websites and repositories, with [Cursor](https://cursor.com/) Cloud agents.            |
+| GitHub          | Looks after my repositories on GitHub.                                                                         |
+| Obsidian        | Keeps my Obsidian vault in order.                                                                              |
+| LLM Wiki        | Maintains the LLM Wiki overnight.                                                                              |
+| Hotaru          | Reads my news in Hotaru and briefs me when I ask.                                                              |
+| Dropbox         | Sorts and renames my documents and files in Dropbox.                                                           |
+| Writer          | Researches topics and writes essays.                                                                           |
+| Marketing       | Drafts my posts for LinkedIn and 𝕏.                                                                            |
+| Explainer       | Explains anything I want to understand.                                                                        |
+| Product Scout   | Researches products before I buy them.                                                                         |
+| Librarian       | Maintains my library on Goodreads.                                                                             |
+| Cinephile       | Keeps track of my movies and TV shows.                                                                         |
+| Ancap           | My libertarian sidekick.                                                                                       |
+| Audiophile      | Plays and maintains my music and podcasts on Spotify.                                                          |
+| MyMind          | Looks after my bookmarks and inspiration on MyMind.                                                            |
+| Readwise        | Handles my Readwise highlights.                                                                                |
+
+Grok Bot researched over 50 documents and notes with ideas for a topic I had carried around with me for two years. It researched the topic, suggested a story, wrote the outline, and wrote the final article [Prometheus at Starbase](https://www.stefanimhoff.de/writing/prometheus-at-starbase/) in a matter of hours—a task that would previously have cost me dozens of hours.
+
+I also called the bot by voice and told it to update a number on my latest blog post. It researched the correct number, checked it across all articles, and opened a pull request in under a minute.
+
+I was most impressed when I scanned a letter from my landlord in the morning with an <abbr title="Optical Character Recognition">OCR</abbr> scanner app that automatically moves the scan into my library in Dropbox. That evening, when the accountant bot worked on the document, it told me the letter had an appointment and a task for me. It suggested adding an appointment to my calendar for a heating-system check and creating a to-do the day before to empty the wall cabinet with the heater of my personal stuff.
+
+Yes, Grok Bot will proactively remind you of important tasks.
+
+## Conducting, not coding
+
+By November, goal mode had a new problem: me. I ran several agents at once, and I lost track of which one was waiting for me, which build was red, and which branch belonged to which task. I didn’t want to juggle Git worktrees, watch CI, or open pull requests by hand. That is exactly the kind of work I wanted to stop doing.
+
+At the end of November, I moved to [Orca](https://orca.dev/), my favorite <abbr title="Agentic Development Environment">ADE</abbr> so far. Orca gives every task its own workspace and its own worker agent, and an orchestrator bot keeps track of all of them. I don’t start agents anymore. I write an issue in Linear—or tell my orchestrator bot what I want—and it hands the work to a worker in the right project. The worker owns its pull request until the checks are green and every review comment is answered. I review, decide, and merge.
+
+For new projects, I now plan only a handful of large Linear documents or issues that agents own end to end, plus a few checkpoints where I make the core decisions: the name, the design, the data. I don’t micromanage anymore. Many of my colleagues are still chatting back and forth or sitting in plan mode. I am conducting.
+
+The last weeks of the year showed what that means.
+
+### A Firefly Against the Flood
+
+I have read the web through RSS since at least 2005—first in Google Reader, then Feedly, Feedbin with Reeder, and finally Inoreader. Every reader I rented slowly stopped being a reader. So in November, I built my own.
+
+Hotaru (<Ruby base="螢" text="ほたる" />, firefly) is a self-hosted RSS and news reader in Svelte, SvelteKit, and Drizzle. It scores every item for Signal, Facts, and Hype, learns what I care about, groups the same news into one story, checks its claims, and has an agent next to the feeds that I can ask questions. Under the hood, it uses Pi Durable. It comes as an installable web app with push notifications, a <abbr title="Command Line Interface">CLI</abbr> on npm, a terminal UI, an MCP server, and browser extensions for Chrome and Firefox.
+
+On December 4, 2026, I released it as open source. The code is on [GitHub](https://github.com/kogakure/hotaru), the project lives at [hotaru.rocks](https://hotaru.rocks/), and the whole story—twenty years of RSS and why I gave up renting readers—is in [Hotaru goes Open Source](https://www.stefanimhoff.de/writing/hotaru-goes-open-source/).
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-hotaru-reader.webp"
+  alt="Hotaru in four panels: the dark stream view with image cards for a bonsai, a housing complex, and a Zen garden, each with Signal, Facts, and Hype bars; a card reading “Many paths, one lantern” that lists the web app, CLI, TUI, MCP, and the Chrome and Firefox extension; the terminal UI with a list of unread items and their scores; and the mascot, an old man with round glasses and a lantern, sitting on an open book among fireflies."
+  caption="Hotaru: one stream, three scores, and many doors—web, terminal, CLI, MCP, and the browser. And a mascot with a lantern."
+  size="wide"
+/>
+
+### A Gold Coin for My Finances
+
+My finances were the next itch. Actual Budget and Wealthfolio didn’t stay, and the app I had used for years before them had collected its own errors over a decade.
+
+So I built Koban (<Ruby base="小判" text="こばん" />, an old Japanese gold coin), my own finance app. Again Svelte and SvelteKit, again self-hosted, in German and English from day one. It has accounts, transactions, transfers, standing orders, a weekly check that tells me which expected payments never happened, investments with daily prices for securities, precious metals, and crypto, and a net worth history that goes back to 2016. Backups are encrypted and stored off the server.
+
+I planned it as a few large issues and a few checkpoints for me: the design direction, the data I had to provide, and the sign-off. The agents did the rest. Within days of the first line of code, ten years of financial data were imported, and every account balance matched.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-koban-app.webp"
+  alt="Koban with demo data in four screens. The overview with a net worth chart, a weekly check, assets by class, and money per account; the ledger of a checking account named “Fiat” with a balance chart and entries such as “Stacking sats” and “State Power Monopoly”; the investments page with Tesla, SpaceX (pre-IPO, very mock), Rearden Steel, d’Anconia Copper, and Bitcoin in Satoshi’s Wallet; and spending by category, led by the Tax Office at 58 percent."
+  caption="Koban with demo data: a checking account called “Fiat,” Satoshi’s Wallet, Rothbard’s Gold Reserve—and the Tax Office as the biggest expense. Only the numbers are made up."
+  size="wide"
+/>
+
+### This Time, I Skipped the Printer
+
+In May 2025, I published the first part of [The Modern Atlas Shrugged](https://www.stefanimhoff.de/writing/modern-atlas-shrugged-1-signs-of-decline/), an essay series on how the world of Ayn Rand’s novel turns into our reality. In December, it became a book, too: _The Modern Atlas Shrugged_ in English and _Der moderne Atlas wirft die Welt ab_ in German.
+
+Claude planned it in one day, and the four books were built the next: a PDF and an EPUB in each language, typeset with Pandoc and Typst, with a cover, all the illustrations from the essays, and a generated index. After my adventure with the kogakure.de print book, I didn’t even think about a printer. You can download all four files for free at the end of each essay.
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-modern-atlas-shrugged-book.webp"
+  alt="Six pages of the book in black and gold. Top: the English and German covers, each with three arched panels showing Atlas holding up the world, and the opening page of Part I, “The Signs of Decline,” with Atlas lifting a globe over a city. Bottom: a chapter page with a painting of John Galt at a radio microphone, a page with an open vault full of gold bars and surveillance cameras, and the index."
+  caption="The Modern Atlas Shrugged as a book: English and German, PDF and EPUB, with a generated index. Free, and without a printer."
+  size="wide"
+/>
+
+### The Same Extension, Twice in One Year
+
+Component Highlighter got its second rewrite of the year. Claude broke the work into 22 Linear issues. Four days later, version 2.0 was out—for Chrome and, for the first time, [Firefox](https://addons.mozilla.org/en-US/firefox/addon/component-highlighter/). It runs several design systems at once, each with its own color, shows its labels inside iframes, has keyboard shortcuts, and syncs its settings to your other computers through the browser’s own sync. It also got its own website at [component-highlighter.imhoff.name](https://component-highlighter.imhoff.name/), and the code is on [GitHub](https://github.com/kogakure/component-highlighter-browser-extension).
+
+<Image
+  src="/assets/images/posts/conductor-of-twenty-three-bots-component-highlighter-site.webp"
+  alt="The Component Highlighter website: the headline “See which component is which,” buttons to add the extension to Chrome or Firefox, and an illustration of a shop page where the extension outlines the header, search field, avatar, and product cards and labels each with its component name."
+  caption="Component Highlighter 2.0, for Chrome and Firefox—with its own one-page website."
+  size="wide"
+/>
+
+A news reader, a finance app, a book, and an extension—in about six weeks, next to my day job. A year ago, any one of them would have been my project for the year.
+
+## My 2026 toolbox
+
+I tried a lot of agentic tooling this year. This is what I actually used—as of the moment I am writing this. The list changes every few weeks.
+
+I subscribed to [Claude Code](https://claude.com/product/claude-code) for nearly the whole year, and Opus 5.5 on medium effort is the model I use most. It is still the best model to code, and it can do anything. At work, I use Claude Team Max. It is good enough to code the whole day; I ran into our extra budget only once or twice.
+
+I tinkered with the [Pi](https://pi.dev/) agent since March and used Pi Durable in Hotaru. From April to June, I had an [OpenCode](https://opencode.ai/) Go subscription and tried all kinds of Chinese models, from Kimi K2 to GLM and DeepSeek. I had OpenAI Plus from March to August, but Claude just delivered better results. And from August to September, I ran my own [Hermes Agent](https://hermes-agent.nousresearch.com/) instance on my VPS, with OpenAI and Chinese models. It was overhyped, and it never did what I wanted reliably.
+
+Grok was with me all year. I had Grok Lite through 𝕏 Pro, subscribed to SuperGrok in August, and moved both into one 𝕏 Premium account in October—mostly for [Grok Bot](https://x.ai/bot). It is the best assistant out there, and it slowly took over so much of my tedious daily work. [Grok Build](https://x.ai/build) is nice, but not yet good enough for frontier work. I use it to maintain and update my notes, and it is quite good at writing bash scripts.
+
+My terminal changed, too. From August to November, [Herdr](https://herdr.dev/) in the Ghostty terminal was my main driver. For my simple AI workflows, I switched to [Superlogical Rex](https://www.superlogical.com/)—such a beautiful terminal multiplexer. I can steer my agents from the sofa. I used [T3 Code](https://t3.codes/) for a few weeks in November. It was nice, but I needed orchestration. So at the end of November, I moved to [Orca](https://orca.dev/), and I mostly drive it from one of my orchestrator bots, from Linear issues, or from the Linear Workbench.
+
+## I have things to build
+
+I never cared too much about coding. I wanted to create beautiful interfaces, and I did not want to ask a gatekeeper for permission to publish them.
+
+In 2026, the models finally got good enough to meet me there. They still stumble on fingers, and on chains, and on a line of type sitting on the edge of a photograph. Then, sometime in the summer, they stopped stumbling enough that I could build more in a few months than I had built in years.
+
+I started the year with an autocomplete. Then came plans, then goals, and in the end an orchestra. Each step meant letting go of a little more control, and each time I got more done, not less.
+
+The puzzle-solvers can keep mourning the puzzle. Writing code manually is over. That is not a threat. It is the best news a builder has had in a long time.
+
+I am not going back.
+
+[^lee2026aa]: Melissa Lee (2026): [An AI solution to an 80-year-old problem has shocked mathematicians](https://theconversation.com/an-ai-solution-to-an-80-year-old-problem-has-shocked-mathematicians-283686)
+
+[^papex2026aa]: Papex (2026): [How many Erdős problems has AI solved? October 2026](https://papex.org/blog/how-many-erdos-problems-has-ai-solved)
+
+[^kakaes2026aa]: Konstantin Kakaes (2026): [Why the Legendary Erdős Problems Are Falling to AI](https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/)
+
+[^roemmele2025aa]: Brian Roemmele (2025): [You Have 5000 Days. How To Navigate The End Of Work As We Know It. Part 1.](https://readmultiplex.com/2025/12/24/you-have-5000-days-how-to-navigate-the-end-of-work-as-we-know-it-part-1/)
+
+[^xai2026aa]: xAI (2026): [Introducing Grok 4.5](https://x.ai/news/grok-4-5)
+
+[^xai2026ab]: xAI (2026): [Introducing Grok Build](https://x.ai/news/grok-build-cli)
+
+[^cremieux2026aa]: Crémieux (2026): [“Someone gave a bunch of LLMs the PoliticalCompass questions”](https://x.com/cremieuxrecueil/status/2093383500757909866)
+
+[^dnbg2006aa]: Bundesministerium der Justiz (2006): [§ 14 DNBG — Ablieferungspflicht](https://www.gesetze-im-internet.de/dnbg/__14.html)
+
+[^dnbg2006ab]: Bundesministerium der Justiz (2006): [§ 19 DNBG — Bußgeldvorschriften](https://www.gesetze-im-internet.de/dnbg/__19.html)
+
+[^dnb2026aa]: Deutsche Nationalbibliothek (2026): [Unser Sammelauftrag](https://www.dnb.de/DE/Professionell/Sammeln/sammeln_node.html)
+
+[^epflicht2026aa]: Staats- und Universitätsbibliothek Hamburg (2026): [E-Pflicht Hamburg](https://www.epflicht.hamburg/)
+
+[^regal2026aa]: REGAL (2026): [Bring! Labs: Rekordwachstum in Österreich](https://regal.at/news/2026/02/bring-labs-rekordwachstum-in-oesterreich)
